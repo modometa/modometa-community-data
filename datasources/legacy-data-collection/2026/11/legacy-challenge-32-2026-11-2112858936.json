@@ -1,0 +1,1046 @@
+{
+  "Tournament": {
+    "Id": "legacy-challenge-32-2026-11-2112858936",
+    "Date": "2026-11-21",
+    "Name": "Legacy Challenge 32",
+    "PlayerCount": 57,
+    "Source": "legacy-data-collection",
+    "SheetId": "1C7AFdGaZ1JiZyA0XZtWs_HM5sTkfFnrFonLyIMstPVM"
+  },
+  "Players": [
+    {
+      "Player": "ReformedPaolo",
+      "Archetype": "Hogaak Tempo"
+    },
+    {
+      "Player": "Kihara_Works",
+      "Archetype": "Affinity Stompy"
+    },
+    {
+      "Player": "TrueFuturism",
+      "Archetype": "Colorless Cloudpost"
+    },
+    {
+      "Player": "duke12",
+      "Archetype": "Doomsday"
+    },
+    {
+      "Player": "wiky",
+      "Archetype": "Hogaak Tempo"
+    },
+    {
+      "Player": "WeareVenom",
+      "Archetype": "Doomsday"
+    },
+    {
+      "Player": "ramenseijin",
+      "Archetype": "Beanstalk Control (Non-Yorion)"
+    },
+    {
+      "Player": "pepeteam",
+      "Archetype": "Lands"
+    },
+    {
+      "Player": "choutin",
+      "Archetype": "Black Midrange"
+    },
+    {
+      "Player": "Sol-e22558",
+      "Archetype": "Selesnya Depths"
+    },
+    {
+      "Player": "OSCA66",
+      "Archetype": "Hogaak Tempo"
+    },
+    {
+      "Player": "alexeezayyy",
+      "Archetype": "Lands"
+    },
+    {
+      "Player": "Zolgia108",
+      "Archetype": "Eldrazi"
+    },
+    {
+      "Player": "nekoyama2",
+      "Archetype": "Beanstalk Control (Non-Yorion)"
+    },
+    {
+      "Player": "kozz27",
+      "Archetype": "Boros Stompy"
+    },
+    {
+      "Player": "Nazka",
+      "Archetype": "Lands"
+    },
+    {
+      "Player": "_Shikamaru_",
+      "Archetype": "Rakdos Reanimator"
+    },
+    {
+      "Player": "Granham",
+      "Archetype": "Lands"
+    },
+    {
+      "Player": "FGC",
+      "Archetype": "Doomsday"
+    },
+    {
+      "Player": "ZYX-FXY",
+      "Archetype": "Sneak and Show"
+    },
+    {
+      "Player": "RyanWu",
+      "Archetype": "Jeskai Control"
+    },
+    {
+      "Player": "Nanovo",
+      "Archetype": "Death and Taxes - BW (Yorion)"
+    },
+    {
+      "Player": "trunks132",
+      "Archetype": "Jeskai Control"
+    },
+    {
+      "Player": "Utsunomiya",
+      "Archetype": "Other Permanent Combo"
+    },
+    {
+      "Player": "Sorathrix",
+      "Archetype": "Boros Energy"
+    },
+    {
+      "Player": "Oceansoul92",
+      "Archetype": "Dimir Tempo"
+    },
+    {
+      "Player": "Vlalutscher",
+      "Archetype": "The EPIC Storm"
+    },
+    {
+      "Player": "colm_147",
+      "Archetype": "Hogaak Tempo"
+    },
+    {
+      "Player": "Penguincards",
+      "Archetype": "Elves"
+    },
+    {
+      "Player": "Mimmo_Scarcella",
+      "Archetype": "Izzet Tempo"
+    },
+    {
+      "Player": "eyeofugin",
+      "Archetype": "Eldrazi"
+    },
+    {
+      "Player": "Peppembr",
+      "Archetype": "Mystic Forge Combo"
+    },
+    {
+      "Player": "Cirxi",
+      "Archetype": "Saga Storm"
+    },
+    {
+      "Player": "vdboule",
+      "Archetype": "Dimir Tempo"
+    },
+    {
+      "Player": "Ark4n",
+      "Archetype": "Hogaak Moonshadow"
+    },
+    {
+      "Player": "i_b_TRUE",
+      "Archetype": "Azorius Tempo"
+    },
+    {
+      "Player": "vento1223",
+      "Archetype": "Mardu Energy"
+    },
+    {
+      "Player": "musasabi",
+      "Archetype": "Mystic Forge Combo"
+    },
+    {
+      "Player": "l337erhosen",
+      "Archetype": "Boros Energy"
+    },
+    {
+      "Player": "waka8",
+      "Archetype": "Merfolk"
+    },
+    {
+      "Player": "Dein_Freund_der_Baum",
+      "Archetype": "Selesnya Depths"
+    },
+    {
+      "Player": "olbeda",
+      "Archetype": "Death and Taxes - BW (Yorion)"
+    },
+    {
+      "Player": "vodkaMian",
+      "Archetype": "Red Stompy"
+    },
+    {
+      "Player": "Carroz",
+      "Archetype": "Cephalid Breakfast"
+    },
+    {
+      "Player": "daibloXSC",
+      "Archetype": "Doomsday"
+    },
+    {
+      "Player": "RedArmada",
+      "Archetype": "Eldrazi"
+    },
+    {
+      "Player": "Unlif3",
+      "Archetype": "Aluren"
+    },
+    {
+      "Player": "RIDDLE0423",
+      "Archetype": "Cephalid Breakfast"
+    },
+    {
+      "Player": "JPA93",
+      "Archetype": "Sneak and Show"
+    },
+    {
+      "Player": "habsburger",
+      "Archetype": "Beanstalk Control (Non-Yorion)"
+    },
+    {
+      "Player": "archerplaysgames",
+      "Archetype": "Necrodominance Combo"
+    },
+    {
+      "Player": "TheCrimsonChin",
+      "Archetype": "Eldrazi"
+    },
+    {
+      "Player": "Taddy_99",
+      "Archetype": "Omni-Tell"
+    },
+    {
+      "Player": "nao_xx",
+      "Archetype": "Doomsday"
+    },
+    {
+      "Player": "shenmeng",
+      "Archetype": "Jeskai Control"
+    },
+    {
+      "Player": "yoshiwata",
+      "Archetype": "Death and Taxes - BW (Yorion)"
+    },
+    {
+      "Player": "snoopy-magic",
+      "Archetype": "Aluren"
+    }
+  ],
+  "Rounds": [
+    {
+      "RoundName": "Round 1",
+      "RoundType": "Swiss",
+      "Matches": [
+        {
+          "Player1": "alexeezayyy",
+          "Player2": "vodkaMian",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "Carroz",
+          "Player2": "yoshiwata",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "choutin",
+          "Player2": "_Shikamaru_",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "daibloXSC",
+          "Player2": "RedArmada",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "duke12",
+          "Player2": "habsburger",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "eyeofugin",
+          "Player2": "musasabi",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "FGC",
+          "Player2": "colm_147",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "Granham",
+          "Player2": "Ark4n",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "Kihara_Works",
+          "Player2": "ZYX-FXY",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "kozz27",
+          "Player2": "i_b_TRUE",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "l337erhosen",
+          "Player2": "Unlif3",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "nekoyama2",
+          "Player2": "Cirxi",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Oceansoul92",
+          "Player2": "TheCrimsonChin",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "OSCA66",
+          "Player2": "Dein_Freund_der_Baum",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "Penguincards",
+          "Player2": "snoopy-magic",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "pepeteam",
+          "Player2": "RIDDLE0423",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Peppembr",
+          "Player2": "Taddy_99",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "ramenseijin",
+          "Player2": "Utsunomiya",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "ReformedPaolo",
+          "Player2": "Nanovo",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "RyanWu",
+          "Player2": "waka8",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Sol-e22558",
+          "Player2": "Mimmo_Scarcella",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Sorathrix",
+          "Player2": "JPA93",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "trunks132",
+          "Player2": "shenmeng",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "vdboule",
+          "Player2": "archerplaysgames",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Vlalutscher",
+          "Player2": "nao_xx",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "WeareVenom",
+          "Player2": "vento1223",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "wiky",
+          "Player2": "olbeda",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Zolgia108",
+          "Player2": "Nazka",
+          "Result": "2-1-0"
+        }
+      ]
+    },
+    {
+      "RoundName": "Round 2",
+      "RoundType": "Swiss",
+      "Matches": [
+        {
+          "Player1": "_Shikamaru_",
+          "Player2": "daibloXSC",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "alexeezayyy",
+          "Player2": "yoshiwata",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "choutin",
+          "Player2": "Zolgia108",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "Cirxi",
+          "Player2": "habsburger",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "duke12",
+          "Player2": "Penguincards",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "FGC",
+          "Player2": "JPA93",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Granham",
+          "Player2": "RedArmada",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "i_b_TRUE",
+          "Player2": "shenmeng",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Kihara_Works",
+          "Player2": "RIDDLE0423",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "kozz27",
+          "Player2": "Oceansoul92",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "l337erhosen",
+          "Player2": "nao_xx",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Nanovo",
+          "Player2": "Carroz",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Nazka",
+          "Player2": "olbeda",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "nekoyama2",
+          "Player2": "RyanWu",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "OSCA66",
+          "Player2": "Mimmo_Scarcella",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "pepeteam",
+          "Player2": "Peppembr",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "ramenseijin",
+          "Player2": "archerplaysgames",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "ReformedPaolo",
+          "Player2": "TheCrimsonChin",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Sol-e22558",
+          "Player2": "Ark4n",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "TrueFuturism",
+          "Player2": "Sorathrix",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "trunks132",
+          "Player2": "colm_147",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "vdboule",
+          "Player2": "Unlif3",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "vento1223",
+          "Player2": "Taddy_99",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Vlalutscher",
+          "Player2": "vodkaMian",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "waka8",
+          "Player2": "snoopy-magic",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "WeareVenom",
+          "Player2": "Dein_Freund_der_Baum",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "wiky",
+          "Player2": "Utsunomiya",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "ZYX-FXY",
+          "Player2": "musasabi",
+          "Result": "2-0-0"
+        }
+      ]
+    },
+    {
+      "RoundName": "Round 3",
+      "RoundType": "Swiss",
+      "Matches": [
+        {
+          "Player1": "_Shikamaru_",
+          "Player2": "vodkaMian",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "alexeezayyy",
+          "Player2": "Nazka",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "choutin",
+          "Player2": "colm_147",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Cirxi",
+          "Player2": "l337erhosen",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "duke12",
+          "Player2": "trunks132",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "i_b_TRUE",
+          "Player2": "waka8",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Kihara_Works",
+          "Player2": "Dein_Freund_der_Baum",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "kozz27",
+          "Player2": "Granham",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Mimmo_Scarcella",
+          "Player2": "Taddy_99",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "nekoyama2",
+          "Player2": "FGC",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "olbeda",
+          "Player2": "TheCrimsonChin",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "OSCA66",
+          "Player2": "Utsunomiya",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Penguincards",
+          "Player2": "daibloXSC",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "pepeteam",
+          "Player2": "Vlalutscher",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Peppembr",
+          "Player2": "Unlif3",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "ramenseijin",
+          "Player2": "Carroz",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "RedArmada",
+          "Player2": "yoshiwata",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "ReformedPaolo",
+          "Player2": "eyeofugin",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Sol-e22558",
+          "Player2": "Nanovo",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Sorathrix",
+          "Player2": "Ark4n",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "TrueFuturism",
+          "Player2": "vdboule",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "vento1223",
+          "Player2": "musasabi",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "WeareVenom",
+          "Player2": "Oceansoul92",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "wiky",
+          "Player2": "RyanWu",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Zolgia108",
+          "Player2": "ZYX-FXY",
+          "Result": "1-2-0"
+        }
+      ]
+    },
+    {
+      "RoundName": "Round 4",
+      "RoundType": "Swiss",
+      "Matches": [
+        {
+          "Player1": "alexeezayyy",
+          "Player2": "_Shikamaru_",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "choutin",
+          "Player2": "Penguincards",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "colm_147",
+          "Player2": "Ark4n",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "duke12",
+          "Player2": "vdboule",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "eyeofugin",
+          "Player2": "RedArmada",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "FGC",
+          "Player2": "daibloXSC",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Granham",
+          "Player2": "olbeda",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Kihara_Works",
+          "Player2": "Cirxi",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "l337erhosen",
+          "Player2": "Dein_Freund_der_Baum",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Nanovo",
+          "Player2": "musasabi",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Nazka",
+          "Player2": "Taddy_99",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Oceansoul92",
+          "Player2": "Vlalutscher",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "OSCA66",
+          "Player2": "kozz27",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "pepeteam",
+          "Player2": "trunks132",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "ramenseijin",
+          "Player2": "nekoyama2",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "ReformedPaolo",
+          "Player2": "Mimmo_Scarcella",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Sorathrix",
+          "Player2": "Peppembr",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "TrueFuturism",
+          "Player2": "ZYX-FXY",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Utsunomiya",
+          "Player2": "vodkaMian",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "vento1223",
+          "Player2": "waka8",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "WeareVenom",
+          "Player2": "Sol-e22558",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "wiky",
+          "Player2": "i_b_TRUE",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Zolgia108",
+          "Player2": "RyanWu",
+          "Result": "1-2-0"
+        }
+      ]
+    },
+    {
+      "RoundName": "Round 5",
+      "RoundType": "Swiss",
+      "Matches": [
+        {
+          "Player1": "_Shikamaru_",
+          "Player2": "l337erhosen",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "choutin",
+          "Player2": "Vlalutscher",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "duke12",
+          "Player2": "Nanovo",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "FGC",
+          "Player2": "Cirxi",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Granham",
+          "Player2": "colm_147",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Kihara_Works",
+          "Player2": "alexeezayyy",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "kozz27",
+          "Player2": "Utsunomiya",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Mimmo_Scarcella",
+          "Player2": "vodkaMian",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "musasabi",
+          "Player2": "waka8",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "Nazka",
+          "Player2": "eyeofugin",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "nekoyama2",
+          "Player2": "vento1223",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "OSCA66",
+          "Player2": "trunks132",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Penguincards",
+          "Player2": "vdboule",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Peppembr",
+          "Player2": "i_b_TRUE",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "ramenseijin",
+          "Player2": "RyanWu",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "ReformedPaolo",
+          "Player2": "ZYX-FXY",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Sol-e22558",
+          "Player2": "Sorathrix",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "TrueFuturism",
+          "Player2": "pepeteam",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "wiky",
+          "Player2": "WeareVenom",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Zolgia108",
+          "Player2": "Oceansoul92",
+          "Result": "2-1-0"
+        }
+      ]
+    },
+    {
+      "RoundName": "Round 6",
+      "RoundType": "Swiss",
+      "Matches": [
+        {
+          "Player1": "_Shikamaru_",
+          "Player2": "Penguincards",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "alexeezayyy",
+          "Player2": "Peppembr",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "colm_147",
+          "Player2": "vento1223",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "duke12",
+          "Player2": "Sol-e22558",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "eyeofugin",
+          "Player2": "waka8",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "FGC",
+          "Player2": "Sorathrix",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Granham",
+          "Player2": "ZYX-FXY",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Kihara_Works",
+          "Player2": "choutin",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "kozz27",
+          "Player2": "Cirxi",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Mimmo_Scarcella",
+          "Player2": "musasabi",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Nazka",
+          "Player2": "RyanWu",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "nekoyama2",
+          "Player2": "Vlalutscher",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Oceansoul92",
+          "Player2": "vdboule",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "ramenseijin",
+          "Player2": "OSCA66",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "ReformedPaolo",
+          "Player2": "pepeteam",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "TrueFuturism",
+          "Player2": "wiky",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Utsunomiya",
+          "Player2": "Ark4n",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "WeareVenom",
+          "Player2": "Nanovo",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Zolgia108",
+          "Player2": "trunks132",
+          "Result": "2-1-0"
+        }
+      ]
+    },
+    {
+      "RoundName": "Round 7",
+      "RoundType": "Top8",
+      "Matches": [
+        {
+          "Player1": "duke12",
+          "Player2": "WeareVenom",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Kihara_Works",
+          "Player2": "wiky",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "ReformedPaolo",
+          "Player2": "ramenseijin",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "TrueFuturism",
+          "Player2": "pepeteam",
+          "Result": "2-0-0"
+        }
+      ]
+    },
+    {
+      "RoundName": "Round 8",
+      "RoundType": "Top8",
+      "Matches": [
+        {
+          "Player1": "Kihara_Works",
+          "Player2": "duke12",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "ReformedPaolo",
+          "Player2": "TrueFuturism",
+          "Result": "2-1-0"
+        }
+      ]
+    },
+    {
+      "RoundName": "Round 9",
+      "RoundType": "Top8",
+      "Matches": [
+        {
+          "Player1": "ReformedPaolo",
+          "Player2": "Kihara_Works",
+          "Result": "2-1-0"
+        }
+      ]
+    }
+  ]
+}
