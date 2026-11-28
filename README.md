@@ -55,7 +55,7 @@ You can pull data or update challenge mappings using the CLI tools:
 
 #### Legacy Data Collection (LDC)
 ```bash
-# Create or update legacy_challenges.yaml for a year from the official MTGO calendar
+# Create or update legacy_challenges.yaml for a year from the official MTGO calendar and LDCP Drive folder
 uv run pull-ldc --update-yaml 2026
 
 # Pull all mapped challenges where JSON has not yet been generated
