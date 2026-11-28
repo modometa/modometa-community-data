@@ -1,0 +1,5864 @@
+{
+  "Tournament": {
+    "Id": "legacy-showcase-challenge-2026-11-2212858913",
+    "Date": "2026-11-22",
+    "Name": "Legacy Showcase Challenge",
+    "PlayerCount": 302,
+    "Source": "legacy-data-collection",
+    "SheetId": "18bXDH8fLqVJXiCipZgF3M2EN6Sw6-U70r6VJ8FNQDI0"
+  },
+  "Players": [
+    {
+      "Player": "yriel",
+      "Archetype": "Azorius Tempo"
+    },
+    {
+      "Player": "wooop_orc",
+      "Archetype": "Jeskai Control"
+    },
+    {
+      "Player": "wonderPreaux",
+      "Archetype": "Doomsday"
+    },
+    {
+      "Player": "Mav40121",
+      "Archetype": "Mardu Energy"
+    },
+    {
+      "Player": "ZeeSeeKay",
+      "Archetype": "Other Permanent Combo"
+    },
+    {
+      "Player": "cthulhudude23",
+      "Archetype": "Mystic Forge Combo"
+    },
+    {
+      "Player": "Ark4n",
+      "Archetype": "Sneak and Show"
+    },
+    {
+      "Player": "Cena",
+      "Archetype": "Hogaak Tempo"
+    },
+    {
+      "Player": "Bonfigs",
+      "Archetype": "Lands"
+    },
+    {
+      "Player": "Oceansoul92",
+      "Archetype": "Dimir Tempo"
+    },
+    {
+      "Player": "Misplacedginger",
+      "Archetype": "Hogaak Tempo"
+    },
+    {
+      "Player": "NuBlkAu",
+      "Archetype": "Mystic Forge Combo"
+    },
+    {
+      "Player": "IamActuallyLvL1",
+      "Archetype": "Aluren"
+    },
+    {
+      "Player": "xJCloud",
+      "Archetype": "Death and Taxes - BW (Yorion)"
+    },
+    {
+      "Player": "theMutz",
+      "Archetype": "Cradle Control"
+    },
+    {
+      "Player": "rastaf",
+      "Archetype": "Hogaak Tempo"
+    },
+    {
+      "Player": "Karazu",
+      "Archetype": "Eldrazi"
+    },
+    {
+      "Player": "HJ_Kaiser",
+      "Archetype": "Doomsday"
+    },
+    {
+      "Player": "Munchlax446",
+      "Archetype": "Doomsday"
+    },
+    {
+      "Player": "HouseOfManaMTG",
+      "Archetype": "Tron"
+    },
+    {
+      "Player": "Martinho1111",
+      "Archetype": "Mystic Forge Combo"
+    },
+    {
+      "Player": "komattaman",
+      "Archetype": "Hogaak Tempo"
+    },
+    {
+      "Player": "easymoneymarksman",
+      "Archetype": "Hogaak Tempo"
+    },
+    {
+      "Player": "TheJunkDog",
+      "Archetype": "Sneak and Show"
+    },
+    {
+      "Player": "rSea",
+      "Archetype": "The EPIC Storm"
+    },
+    {
+      "Player": "Didackith",
+      "Archetype": "Loam Pox"
+    },
+    {
+      "Player": "harmonywoods",
+      "Archetype": "Hogaak Tempo"
+    },
+    {
+      "Player": "Bryzem1",
+      "Archetype": "Lands"
+    },
+    {
+      "Player": "Benat",
+      "Archetype": "Elves"
+    },
+    {
+      "Player": "benfig112798",
+      "Archetype": "Hogaak Tempo"
+    },
+    {
+      "Player": "jayrod115",
+      "Archetype": "Boros Energy"
+    },
+    {
+      "Player": "hsrmg7",
+      "Archetype": "Sewer-Cam Combo"
+    },
+    {
+      "Player": "Ak4suk1",
+      "Archetype": "Hogaak Tempo"
+    },
+    {
+      "Player": "Manatome",
+      "Archetype": "Doomsday"
+    },
+    {
+      "Player": "Zhemint",
+      "Archetype": "Lands"
+    },
+    {
+      "Player": "wingzerofnc",
+      "Archetype": "Sneak and Show"
+    },
+    {
+      "Player": "fclyra",
+      "Archetype": "Jeskai Control"
+    },
+    {
+      "Player": "Kizaru_",
+      "Archetype": "Hogaak Tempo"
+    },
+    {
+      "Player": "DawsonCreep",
+      "Archetype": "Hogaak Tempo"
+    },
+    {
+      "Player": "TonyScapone",
+      "Archetype": "Saga Storm"
+    },
+    {
+      "Player": "N01",
+      "Archetype": "Red Painter"
+    },
+    {
+      "Player": "tA326_",
+      "Archetype": "Lands"
+    },
+    {
+      "Player": "gucci_gabe",
+      "Archetype": "Izzet Tempo"
+    },
+    {
+      "Player": "Triac",
+      "Archetype": "Lands"
+    },
+    {
+      "Player": "UniqueUsername3",
+      "Archetype": "Dredge"
+    },
+    {
+      "Player": "MDecker",
+      "Archetype": "Omni-Tell"
+    },
+    {
+      "Player": "Just_Roll",
+      "Archetype": "Hogaak Tempo"
+    },
+    {
+      "Player": "PieGonti",
+      "Archetype": "Boros Energy"
+    },
+    {
+      "Player": "GoblinK1ng",
+      "Archetype": "Doomsday"
+    },
+    {
+      "Player": "_Arise",
+      "Archetype": "Azorius Tempo"
+    },
+    {
+      "Player": "mami",
+      "Archetype": "Mardu Energy"
+    },
+    {
+      "Player": "WeareVenom",
+      "Archetype": "Doomsday"
+    },
+    {
+      "Player": "iamyep",
+      "Archetype": "Hogaak Tempo"
+    },
+    {
+      "Player": "Schmeckles",
+      "Archetype": "Eldrazi"
+    },
+    {
+      "Player": "Imperia86",
+      "Archetype": "Boros Energy"
+    },
+    {
+      "Player": "PedraStone",
+      "Archetype": "Hogaak Tempo"
+    },
+    {
+      "Player": "sGiuG",
+      "Archetype": "Aluren"
+    },
+    {
+      "Player": "justFeather",
+      "Archetype": "Hogaak Tempo"
+    },
+    {
+      "Player": "Blauwe_Smurf",
+      "Archetype": "Aluren"
+    },
+    {
+      "Player": "Imiak",
+      "Archetype": "Boros Energy"
+    },
+    {
+      "Player": "Boin",
+      "Archetype": "Death and Taxes - BW (Yorion)"
+    },
+    {
+      "Player": "golphinus",
+      "Archetype": "Elves"
+    },
+    {
+      "Player": "FrankHolmquist",
+      "Archetype": "Hogaak Tempo"
+    },
+    {
+      "Player": "Milkshake_",
+      "Archetype": "Hogaak Tempo"
+    },
+    {
+      "Player": "Laszlo157",
+      "Archetype": "Azorius Tempo"
+    },
+    {
+      "Player": "zturchan",
+      "Archetype": "White Stompy"
+    },
+    {
+      "Player": "minyafriend",
+      "Archetype": "Azorius Tempo"
+    },
+    {
+      "Player": "Takizawa",
+      "Archetype": "Boros Energy"
+    },
+    {
+      "Player": "FrankDallas22",
+      "Archetype": "Sewer-Cam Combo"
+    },
+    {
+      "Player": "Bails76",
+      "Archetype": "Beanstalk Control (Non-Yorion)"
+    },
+    {
+      "Player": "MatthewS325",
+      "Archetype": "The EPIC Storm"
+    },
+    {
+      "Player": "alicoco",
+      "Archetype": "Mystic Forge Combo"
+    },
+    {
+      "Player": "hugofreitas1",
+      "Archetype": "White Stompy"
+    },
+    {
+      "Player": "TooPoorToPlay",
+      "Archetype": "Beanstalk Control (Non-Yorion)"
+    },
+    {
+      "Player": "daglit92",
+      "Archetype": "Eldrazi"
+    },
+    {
+      "Player": "zNoodz",
+      "Archetype": "Stoneblade"
+    },
+    {
+      "Player": "lifeisaresource",
+      "Archetype": "Lands"
+    },
+    {
+      "Player": "Bosh N Roll",
+      "Archetype": "Hogaak Tempo"
+    },
+    {
+      "Player": "TheDingoKing",
+      "Archetype": "Aluren"
+    },
+    {
+      "Player": "ChargingB",
+      "Archetype": "Dimir Tempo"
+    },
+    {
+      "Player": "Why5oSerious",
+      "Archetype": "Omni-Tell"
+    },
+    {
+      "Player": "danlogan",
+      "Archetype": "Boros Energy"
+    },
+    {
+      "Player": "Vlalutscher",
+      "Archetype": "The EPIC Storm"
+    },
+    {
+      "Player": "yama33",
+      "Archetype": "Doomsday"
+    },
+    {
+      "Player": "einstein9998",
+      "Archetype": "Aluren"
+    },
+    {
+      "Player": "GuildMasterboros7",
+      "Archetype": "Boros Energy"
+    },
+    {
+      "Player": "Nazka",
+      "Archetype": "Lands"
+    },
+    {
+      "Player": "pacoelflaco",
+      "Archetype": "Doomsday"
+    },
+    {
+      "Player": "silviawataru",
+      "Archetype": "Izzet Tempo"
+    },
+    {
+      "Player": "Althayos",
+      "Archetype": "Sneak and Show"
+    },
+    {
+      "Player": "Auripower",
+      "Archetype": "Eldrazi"
+    },
+    {
+      "Player": "HyuugaHeir",
+      "Archetype": "Red Stompy"
+    },
+    {
+      "Player": "Peppembr",
+      "Archetype": "Mystic Forge Combo"
+    },
+    {
+      "Player": "mmapson125",
+      "Archetype": "Selesnya Depths"
+    },
+    {
+      "Player": "Otazz",
+      "Archetype": "Aluren"
+    },
+    {
+      "Player": "Fransadness",
+      "Archetype": "Dimir Tempo"
+    },
+    {
+      "Player": "blademagician",
+      "Archetype": "Hogaak Tempo"
+    },
+    {
+      "Player": "meanfannypack",
+      "Archetype": "Death and Taxes - BW (Yorion)"
+    },
+    {
+      "Player": "ThreeApes1312",
+      "Archetype": "Hogaak Tempo"
+    },
+    {
+      "Player": "Tappedkitty2",
+      "Archetype": "Oops All Spells"
+    },
+    {
+      "Player": "Gunks",
+      "Archetype": "Saga Storm"
+    },
+    {
+      "Player": "Sorivid",
+      "Archetype": "Eldrazi"
+    },
+    {
+      "Player": "stormstorm",
+      "Archetype": "Izzet Tempo"
+    },
+    {
+      "Player": "grindstone-cowboy",
+      "Archetype": "Aluren"
+    },
+    {
+      "Player": "galatriste",
+      "Archetype": "Aluren"
+    },
+    {
+      "Player": "Sharkcaster_Mage",
+      "Archetype": "Lands"
+    },
+    {
+      "Player": "HamburgerJung",
+      "Archetype": "Aluren"
+    },
+    {
+      "Player": "runkor",
+      "Archetype": "Elves"
+    },
+    {
+      "Player": "moon11",
+      "Archetype": "Rakdos Reanimator"
+    },
+    {
+      "Player": "_Atraxa_",
+      "Archetype": "Jeskai Control"
+    },
+    {
+      "Player": "mrchocolate",
+      "Archetype": "Ninjas"
+    },
+    {
+      "Player": "Serosocram",
+      "Archetype": "Other Permanent Combo"
+    },
+    {
+      "Player": "ragavanejoyer",
+      "Archetype": "Doomsday"
+    },
+    {
+      "Player": "TheGrimLavamancer",
+      "Archetype": "Sneak and Show"
+    },
+    {
+      "Player": "VCnet",
+      "Archetype": "Beanstalk Control (Non-Yorion)"
+    },
+    {
+      "Player": "empiricism",
+      "Archetype": "Lands"
+    },
+    {
+      "Player": "Giox96",
+      "Archetype": "Boros Energy"
+    },
+    {
+      "Player": "duckduckmongoose",
+      "Archetype": "Hogaak Tempo"
+    },
+    {
+      "Player": "Mikebrav",
+      "Archetype": "Boros Energy"
+    },
+    {
+      "Player": "NathanLipetz",
+      "Archetype": "Eldrazi"
+    },
+    {
+      "Player": "Carlone90",
+      "Archetype": "Mystic Forge Combo"
+    },
+    {
+      "Player": "MatheusPonciano",
+      "Archetype": "Hogaak Tempo"
+    },
+    {
+      "Player": "Magic_Dads71522",
+      "Archetype": "Sneak and Show"
+    },
+    {
+      "Player": "blakemlee",
+      "Archetype": "Necrodominance Combo"
+    },
+    {
+      "Player": "Profff",
+      "Archetype": "Boros Energy"
+    },
+    {
+      "Player": "ARAPAKO",
+      "Archetype": "Boros Energy"
+    },
+    {
+      "Player": "Matiuzzzo",
+      "Archetype": "Doomsday"
+    },
+    {
+      "Player": "masakitaro",
+      "Archetype": "Tron"
+    },
+    {
+      "Player": "Pmizz",
+      "Archetype": "Rakdos Reanimator"
+    },
+    {
+      "Player": "ejk",
+      "Archetype": "Boros Energy"
+    },
+    {
+      "Player": "Navas",
+      "Archetype": "Beanstalk Control (Non-Yorion)"
+    },
+    {
+      "Player": "uburdub",
+      "Archetype": "Red Painter"
+    },
+    {
+      "Player": "Sommertroll",
+      "Archetype": "Beanstalk Control (Non-Yorion)"
+    },
+    {
+      "Player": "albertosd87",
+      "Archetype": "Jeskai Control"
+    },
+    {
+      "Player": "Rhett7",
+      "Archetype": "The EPIC Storm"
+    },
+    {
+      "Player": "Delthar",
+      "Archetype": "Tron"
+    },
+    {
+      "Player": "frekinsmart",
+      "Archetype": "Azorius Tempo"
+    },
+    {
+      "Player": "Zeect",
+      "Archetype": "Azorius Tempo"
+    },
+    {
+      "Player": "demmers",
+      "Archetype": "Izzet Tempo"
+    },
+    {
+      "Player": "Granham",
+      "Archetype": "Lands"
+    },
+    {
+      "Player": "strochfi",
+      "Archetype": "Aluren"
+    },
+    {
+      "Player": "tyaburi",
+      "Archetype": "Lands"
+    },
+    {
+      "Player": "TrueFuturism",
+      "Archetype": "Omni-Tell"
+    },
+    {
+      "Player": "Dubter",
+      "Archetype": "Doomsday"
+    },
+    {
+      "Player": "firstshot",
+      "Archetype": "Aluren"
+    },
+    {
+      "Player": "robfighting",
+      "Archetype": "Nic Fit"
+    },
+    {
+      "Player": "photolytic",
+      "Archetype": "Rakdos Reanimator"
+    },
+    {
+      "Player": "jjkbb2005",
+      "Archetype": "Elves"
+    },
+    {
+      "Player": "FreakNightmare",
+      "Archetype": "Doomsday"
+    },
+    {
+      "Player": "himihimi",
+      "Archetype": "Hogaak Tempo"
+    },
+    {
+      "Player": "nedyahiske",
+      "Archetype": "Rakdos Reanimator"
+    },
+    {
+      "Player": "newbrak",
+      "Archetype": "Stoneblade"
+    },
+    {
+      "Player": "Robjob4",
+      "Archetype": "Sewer-Cam Combo"
+    },
+    {
+      "Player": "Ibaitor",
+      "Archetype": "Doomsday"
+    },
+    {
+      "Player": "sandahl123",
+      "Archetype": "Izzet Tempo"
+    },
+    {
+      "Player": "lillo6",
+      "Archetype": "Boros Energy"
+    },
+    {
+      "Player": "Avperwat",
+      "Archetype": "Izzet Tempo"
+    },
+    {
+      "Player": "_Horror",
+      "Archetype": "Elves"
+    },
+    {
+      "Player": "DropRegretRepeat",
+      "Archetype": "Mystic Forge Combo"
+    },
+    {
+      "Player": "romariovidal",
+      "Archetype": "Doomsday"
+    },
+    {
+      "Player": "CJBS",
+      "Archetype": "Other Spell Combo"
+    },
+    {
+      "Player": "Ozymandias17",
+      "Archetype": "Beanstalk Control (Non-Yorion)"
+    },
+    {
+      "Player": "JPA93",
+      "Archetype": "Sneak and Show"
+    },
+    {
+      "Player": "helvetti",
+      "Archetype": "Jeskai Control"
+    },
+    {
+      "Player": "Unlif3",
+      "Archetype": "Boros Energy"
+    },
+    {
+      "Player": "kasa",
+      "Archetype": "Hogaak Tempo"
+    },
+    {
+      "Player": "Zoza",
+      "Archetype": "Mystic Forge Combo"
+    },
+    {
+      "Player": "stu909090",
+      "Archetype": "Elves"
+    },
+    {
+      "Player": "Enrichetta",
+      "Archetype": "Doomsday"
+    },
+    {
+      "Player": "huanhuanhuan",
+      "Archetype": "Loam"
+    },
+    {
+      "Player": "Teyvindara",
+      "Archetype": "Mardu Energy"
+    },
+    {
+      "Player": "Valimoth",
+      "Archetype": "Eldrazi"
+    },
+    {
+      "Player": "Erik157751",
+      "Archetype": "Azorius Tempo"
+    },
+    {
+      "Player": "John1111",
+      "Archetype": "Selesnya Depths"
+    },
+    {
+      "Player": "King Feeble",
+      "Archetype": "Mardu Energy"
+    },
+    {
+      "Player": "MATTOMARINAIO",
+      "Archetype": "Izzet Tempo"
+    },
+    {
+      "Player": "vdboule",
+      "Archetype": "Dimir Tempo"
+    },
+    {
+      "Player": "ElCucuy",
+      "Archetype": "Boros Energy"
+    },
+    {
+      "Player": "badgods",
+      "Archetype": "Red Stompy"
+    },
+    {
+      "Player": "jessy_samek",
+      "Archetype": "Mystic Forge Combo"
+    },
+    {
+      "Player": "reojund",
+      "Archetype": "Rakdos Reanimator"
+    },
+    {
+      "Player": "TrueHero",
+      "Archetype": "Boros Stompy"
+    },
+    {
+      "Player": "Vash963",
+      "Archetype": "The EPIC Storm"
+    },
+    {
+      "Player": "Durotan97",
+      "Archetype": "Azorius Tempo"
+    },
+    {
+      "Player": "Ale_Mtg",
+      "Archetype": "Hogaak Tempo"
+    },
+    {
+      "Player": "xhpc007",
+      "Archetype": "Azorius Tempo"
+    },
+    {
+      "Player": "Bigandhard",
+      "Archetype": "Tron"
+    },
+    {
+      "Player": "PabloDoritos",
+      "Archetype": "Izzet Tempo"
+    },
+    {
+      "Player": "Azombra",
+      "Archetype": "Cephalid Breakfast"
+    },
+    {
+      "Player": "nk20",
+      "Archetype": "Lands"
+    },
+    {
+      "Player": "Sisifo94",
+      "Archetype": "Azorius Tempo"
+    },
+    {
+      "Player": "kanican",
+      "Archetype": "Sewer-Cam Combo"
+    },
+    {
+      "Player": "hermanomlg",
+      "Archetype": "Dimir Tempo"
+    },
+    {
+      "Player": "choutin",
+      "Archetype": "Sewer-Cam Combo"
+    },
+    {
+      "Player": "Burioso",
+      "Archetype": "Izzet Tempo"
+    },
+    {
+      "Player": "ch4rm2nd0r",
+      "Archetype": "Doomsday"
+    },
+    {
+      "Player": "dgreen16",
+      "Archetype": "Beanstalk Control (Non-Yorion)"
+    },
+    {
+      "Player": "mw_94gA",
+      "Archetype": "Jeskai Control"
+    },
+    {
+      "Player": "Aced5",
+      "Archetype": "Izzet Tempo"
+    },
+    {
+      "Player": "kozz27",
+      "Archetype": "Boros Stompy"
+    },
+    {
+      "Player": "Diomed_Tidid",
+      "Archetype": "Azorius Tempo"
+    },
+    {
+      "Player": "Cachorrowo",
+      "Archetype": "Mystic Forge Combo"
+    },
+    {
+      "Player": "LucasG1ggs",
+      "Archetype": "Hogaak Tempo"
+    },
+    {
+      "Player": "Kako_Ferrer",
+      "Archetype": "Hogaak Tempo"
+    },
+    {
+      "Player": "Rhysiner",
+      "Archetype": "Selesnya Depths"
+    },
+    {
+      "Player": "thescuba96",
+      "Archetype": "Doomsday"
+    },
+    {
+      "Player": "Neopolis",
+      "Archetype": "Hogaak Tempo"
+    },
+    {
+      "Player": "SknerusMcKwacz",
+      "Archetype": "Hogaak Tempo"
+    },
+    {
+      "Player": "misteriggins",
+      "Archetype": "Death and Taxes - BW (Yorion)"
+    },
+    {
+      "Player": "OSCA66",
+      "Archetype": "Hogaak Tempo"
+    },
+    {
+      "Player": "daibloXSC",
+      "Archetype": "Doomsday"
+    },
+    {
+      "Player": "Mistakenn",
+      "Archetype": "Mystic Forge Combo"
+    },
+    {
+      "Player": "Didgeridude",
+      "Archetype": "Azorius Tempo"
+    },
+    {
+      "Player": "KadettiKersantti",
+      "Archetype": "Dimir Reanimator"
+    },
+    {
+      "Player": "moreno13",
+      "Archetype": "Sewer-Cam Combo"
+    },
+    {
+      "Player": "Gabri091",
+      "Archetype": "Azorius Tempo"
+    },
+    {
+      "Player": "Dark_Shine",
+      "Archetype": "Hogaak Tempo"
+    },
+    {
+      "Player": "musasabi",
+      "Archetype": "Mystic Forge Combo"
+    },
+    {
+      "Player": "oosunq",
+      "Archetype": "Boros Energy"
+    },
+    {
+      "Player": "Depian",
+      "Archetype": "Mardu Energy"
+    },
+    {
+      "Player": "IsolatedSystem",
+      "Archetype": "Death and Taxes - BW (Yorion)"
+    },
+    {
+      "Player": "LarthPursenas",
+      "Archetype": "Elves"
+    },
+    {
+      "Player": "yolad",
+      "Archetype": "Sneak and Show"
+    },
+    {
+      "Player": "Happy_Orc",
+      "Archetype": "Boros Stompy"
+    },
+    {
+      "Player": "motown4",
+      "Archetype": "Necrodominance Combo"
+    },
+    {
+      "Player": "Pankakese",
+      "Archetype": "Doomsday"
+    },
+    {
+      "Player": "DominiqueTutor",
+      "Archetype": "Other Vial"
+    },
+    {
+      "Player": "JohnDoe397",
+      "Archetype": "Death and Taxes - W (Yorion)"
+    },
+    {
+      "Player": "HoldTheElle",
+      "Archetype": "Mystic Forge Combo"
+    },
+    {
+      "Player": "Soondubu",
+      "Archetype": "Cradle Control"
+    },
+    {
+      "Player": "NAMELESSYU",
+      "Archetype": "Death and Taxes - BW (Yorion)"
+    },
+    {
+      "Player": "DrPP",
+      "Archetype": "Doomsday"
+    },
+    {
+      "Player": "J.A.Eliso",
+      "Archetype": "Mystic Forge Combo"
+    },
+    {
+      "Player": "VitorCarvalho01",
+      "Archetype": "Dimir Tempo"
+    },
+    {
+      "Player": "lylogoyf",
+      "Archetype": "Azorius Tempo"
+    },
+    {
+      "Player": "MahfuzVanGogh",
+      "Archetype": "Dredge"
+    },
+    {
+      "Player": "gzy120",
+      "Archetype": "Azorius Tempo"
+    },
+    {
+      "Player": "ingroguham",
+      "Archetype": "Hogaak Tempo"
+    },
+    {
+      "Player": "Zolgia108",
+      "Archetype": "Eldrazi"
+    },
+    {
+      "Player": "Jumba",
+      "Archetype": "Mystic Forge Combo"
+    },
+    {
+      "Player": "Tetsubou",
+      "Archetype": "Aluren"
+    },
+    {
+      "Player": "Carroz",
+      "Archetype": "Other Control"
+    },
+    {
+      "Player": "Killabee",
+      "Archetype": "Riddlesmith Combo"
+    },
+    {
+      "Player": "Univerce",
+      "Archetype": "Hogaak Tempo"
+    },
+    {
+      "Player": "Venom01",
+      "Archetype": "Hogaak Tempo"
+    },
+    {
+      "Player": "acorn_locker",
+      "Archetype": "Hogaak Tempo"
+    },
+    {
+      "Player": "Demian77",
+      "Archetype": "Boros Stompy"
+    },
+    {
+      "Player": "Syns",
+      "Archetype": "Unknown Deck"
+    },
+    {
+      "Player": "eneges",
+      "Archetype": "Death's Shadow"
+    },
+    {
+      "Player": "tataku",
+      "Archetype": "Burn/Red Prowess"
+    },
+    {
+      "Player": "Doc_B",
+      "Archetype": "Boros Stompy"
+    },
+    {
+      "Player": "viktor_von_muerte",
+      "Archetype": "Jeskai Control"
+    },
+    {
+      "Player": "rootpon",
+      "Archetype": "Doomsday"
+    },
+    {
+      "Player": "Makros21",
+      "Archetype": "Azorius Tempo"
+    },
+    {
+      "Player": "duke12",
+      "Archetype": "Rakdos Reanimator"
+    },
+    {
+      "Player": "djjankolive",
+      "Archetype": "Omni-Tell"
+    },
+    {
+      "Player": "fingers1991",
+      "Archetype": "Hogaak Tempo"
+    },
+    {
+      "Player": "pepeteam",
+      "Archetype": "Lands"
+    },
+    {
+      "Player": "DemianDesposito10",
+      "Archetype": "Burn/Red Prowess"
+    },
+    {
+      "Player": "Capriccioso",
+      "Archetype": "Tron"
+    },
+    {
+      "Player": "GieralK",
+      "Archetype": "Azorius Tempo"
+    },
+    {
+      "Player": "Elioda",
+      "Archetype": "Mystic Forge Combo"
+    },
+    {
+      "Player": "Luminati",
+      "Archetype": "Red Stompy"
+    },
+    {
+      "Player": "fatumi",
+      "Archetype": "Doomsday"
+    },
+    {
+      "Player": "Maartene",
+      "Archetype": "Selesnya Depths"
+    },
+    {
+      "Player": "WanderingOnes",
+      "Archetype": "Lands"
+    },
+    {
+      "Player": "TellKou",
+      "Archetype": "Rakdos Reanimator"
+    },
+    {
+      "Player": "2plus2isfive",
+      "Archetype": "Affinity Stompy"
+    },
+    {
+      "Player": "Pe_Efi",
+      "Archetype": "Boros Energy"
+    },
+    {
+      "Player": "Sodeq",
+      "Archetype": "Dredge"
+    },
+    {
+      "Player": "GooseCaboose",
+      "Archetype": "Unknown Deck"
+    },
+    {
+      "Player": "Dabol-R",
+      "Archetype": "Beanstalk Control (Non-Yorion)"
+    },
+    {
+      "Player": "LegacyOjinity",
+      "Archetype": "Unknown Deck"
+    },
+    {
+      "Player": "_Elfkid_",
+      "Archetype": "Hogaak Tempo"
+    },
+    {
+      "Player": "thomps-a-whomps",
+      "Archetype": "Sewer-Cam Combo"
+    },
+    {
+      "Player": "manohito",
+      "Archetype": "Other Tempo"
+    },
+    {
+      "Player": "BG_HoLex",
+      "Archetype": "Lands"
+    },
+    {
+      "Player": "Kihara_Works",
+      "Archetype": "Affinity Stompy"
+    },
+    {
+      "Player": "Wooded_Raptus",
+      "Archetype": "Esper Control"
+    },
+    {
+      "Player": "Fenrir18",
+      "Archetype": "Boros Energy"
+    },
+    {
+      "Player": "Olle0032",
+      "Archetype": "Izzet Tempo"
+    },
+    {
+      "Player": "nao_xx",
+      "Archetype": "Doomsday"
+    },
+    {
+      "Player": "stormcoming",
+      "Archetype": "Unknown Deck"
+    },
+    {
+      "Player": "LVGS",
+      "Archetype": "Rakdos Reanimator"
+    },
+    {
+      "Player": "walrusmadness",
+      "Archetype": "Sneak and Show"
+    },
+    {
+      "Player": "Piiinooo",
+      "Archetype": "Omni-Tell"
+    },
+    {
+      "Player": "McWinSauce",
+      "Archetype": "Beanstalk Control (Yorion)"
+    },
+    {
+      "Player": "Bosseidon",
+      "Archetype": "Izzet Tempo"
+    },
+    {
+      "Player": "Mimmo_Scarcella",
+      "Archetype": "Izzet Tempo"
+    },
+    {
+      "Player": "sedotwc",
+      "Archetype": "Dimir Tempo"
+    },
+    {
+      "Player": "ShadowTitan1",
+      "Archetype": "Azorius Tempo"
+    },
+    {
+      "Player": "PekkaChu",
+      "Archetype": "Izzet Tempo"
+    },
+    {
+      "Player": "RogueUrmel1",
+      "Archetype": "Mystic Forge Combo"
+    },
+    {
+      "Player": "chagu",
+      "Archetype": "Beanstalk Control (Non-Yorion)"
+    },
+    {
+      "Player": "Suzukiii",
+      "Archetype": "Boros Energy"
+    },
+    {
+      "Player": "ReformedPaolo",
+      "Archetype": "Hogaak Tempo"
+    },
+    {
+      "Player": "SFDK",
+      "Archetype": "Boros Energy"
+    },
+    {
+      "Player": "Sergio702",
+      "Archetype": "Azorius Tempo"
+    },
+    {
+      "Player": "Nanovo",
+      "Archetype": "Mystic Forge Combo"
+    },
+    {
+      "Player": "4FunNoWin",
+      "Archetype": ""
+    },
+    {
+      "Player": "lordoflifegain",
+      "Archetype": ""
+    },
+    {
+      "Player": "optivial",
+      "Archetype": ""
+    }
+  ],
+  "Rounds": [
+    {
+      "RoundName": "Round 1",
+      "RoundType": "Swiss",
+      "Matches": [
+        {
+          "Player1": "_Arise",
+          "Player2": "acorn_locker",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "_Atraxa_",
+          "Player2": "Kihara_Works",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "_Horror",
+          "Player2": "PekkaChu",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Aced5",
+          "Player2": "gzy120",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Ak4suk1",
+          "Player2": "wingzerofnc",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "alicoco",
+          "Player2": "PabloDoritos",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Althayos",
+          "Player2": "TheGrimLavamancer",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "ARAPAKO",
+          "Player2": "badgods",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "Ark4n",
+          "Player2": "uburdub",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "Auripower",
+          "Player2": "2plus2isfive",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Avperwat",
+          "Player2": "vdboule",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "Bails76",
+          "Player2": "Jumba",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Benat",
+          "Player2": "Takizawa",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "benfig112798",
+          "Player2": "Didgeridude",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Blauwe_Smurf",
+          "Player2": "Diomed_Tidid",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Boin",
+          "Player2": "djjankolive",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Bonfigs",
+          "Player2": "Tetsubou",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Bosh N Roll",
+          "Player2": "daibloXSC",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Bryzem1",
+          "Player2": "Univerce",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Cachorrowo",
+          "Player2": "HoldTheElle",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Carlone90",
+          "Player2": "DropRegretRepeat",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "Cena",
+          "Player2": "rSea",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "ChargingB",
+          "Player2": "Makros21",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "cthulhudude23",
+          "Player2": "viktor_von_muerte",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "daglit92",
+          "Player2": "blademagician",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "danlogan",
+          "Player2": "Pe_Efi",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "DawsonCreep",
+          "Player2": "Burioso",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "demmers",
+          "Player2": "TellKou",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Depian",
+          "Player2": "lordoflifegain",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Didackith",
+          "Player2": "Syns",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "DominiqueTutor",
+          "Player2": "ReformedPaolo",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Durotan97",
+          "Player2": "GooseCaboose",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "easymoneymarksman",
+          "Player2": "Dubter",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "einstein9998",
+          "Player2": "rootpon",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "ejk",
+          "Player2": "Gabri091",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "ElCucuy",
+          "Player2": "McWinSauce",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "empiricism",
+          "Player2": "Pankakese",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Enrichetta",
+          "Player2": "RogueUrmel1",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Erik157751",
+          "Player2": "LVGS",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "fclyra",
+          "Player2": "xhpc007",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "FrankDallas22",
+          "Player2": "misteriggins",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "FrankHolmquist",
+          "Player2": "Dark_Shine",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Fransadness",
+          "Player2": "LarthPursenas",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "galatriste",
+          "Player2": "stormcoming",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Giox96",
+          "Player2": "Fenrir18",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "GoblinK1ng",
+          "Player2": "Delthar",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "Granham",
+          "Player2": "NAMELESSYU",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "grindstone-cowboy",
+          "Player2": "Mimmo_Scarcella",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "gucci_gabe",
+          "Player2": "thomps-a-whomps",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "GuildMasterboros7",
+          "Player2": "kasa",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "Gunks",
+          "Player2": "moon11",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "HamburgerJung",
+          "Player2": "Magic_Dads71522",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "harmonywoods",
+          "Player2": "mmapson125",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "hermanomlg",
+          "Player2": "LegacyOjinity",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "himihimi",
+          "Player2": "sedotwc",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "HJ_Kaiser",
+          "Player2": "yama33",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "HouseOfManaMTG",
+          "Player2": "oosunq",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "hugofreitas1",
+          "Player2": "fatumi",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "HyuugaHeir",
+          "Player2": "Azombra",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "IamActuallyLvL1",
+          "Player2": "Carroz",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "iamyep",
+          "Player2": "SknerusMcKwacz",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Imiak",
+          "Player2": "ch4rm2nd0r",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "IsolatedSystem",
+          "Player2": "VitorCarvalho01",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "jayrod115",
+          "Player2": "nao_xx",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "jessy_samek",
+          "Player2": "Sergio702",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "John1111",
+          "Player2": "_Elfkid_",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "JPA93",
+          "Player2": "Dabol-R",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Just_Roll",
+          "Player2": "Killabee",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "justFeather",
+          "Player2": "lillo6",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "KadettiKersantti",
+          "Player2": "walrusmadness",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Kako_Ferrer",
+          "Player2": "ingroguham",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Karazu",
+          "Player2": "Imperia86",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "King Feeble",
+          "Player2": "Ale_Mtg",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "komattaman",
+          "Player2": "Robjob4",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "kozz27",
+          "Player2": "GieralK",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Laszlo157",
+          "Player2": "DemianDesposito10",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "lifeisaresource",
+          "Player2": "NathanLipetz",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "lylogoyf",
+          "Player2": "Suzukiii",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Manatome",
+          "Player2": "Doc_B",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Martinho1111",
+          "Player2": "BG_HoLex",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "masakitaro",
+          "Player2": "dgreen16",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "MatheusPonciano",
+          "Player2": "albertosd87",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "Matiuzzzo",
+          "Player2": "frekinsmart",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "MatthewS325",
+          "Player2": "Ibaitor",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "MATTOMARINAIO",
+          "Player2": "moreno13",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Mav40121",
+          "Player2": "huanhuanhuan",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "MDecker",
+          "Player2": "runkor",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "meanfannypack",
+          "Player2": "strochfi",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "minyafriend",
+          "Player2": "Wooded_Raptus",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Misplacedginger",
+          "Player2": "LucasG1ggs",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "motown4",
+          "Player2": "optivial",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "mrchocolate",
+          "Player2": "TrueHero",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Munchlax446",
+          "Player2": "Vlalutscher",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "musasabi",
+          "Player2": "SFDK",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "mw_94gA",
+          "Player2": "4FunNoWin",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "N01",
+          "Player2": "golphinus",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "nedyahiske",
+          "Player2": "helvetti",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "newbrak",
+          "Player2": "Teyvindara",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "nk20",
+          "Player2": "DrPP",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "NuBlkAu",
+          "Player2": "pepeteam",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Oceansoul92",
+          "Player2": "mami",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "OSCA66",
+          "Player2": "ShadowTitan1",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Otazz",
+          "Player2": "duckduckmongoose",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "Ozymandias17",
+          "Player2": "Nanovo",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "pacoelflaco",
+          "Player2": "CJBS",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "PedraStone",
+          "Player2": "Nazka",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Peppembr",
+          "Player2": "eneges",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "photolytic",
+          "Player2": "Zolgia108",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "PieGonti",
+          "Player2": "blakemlee",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Pmizz",
+          "Player2": "Navas",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "Profff",
+          "Player2": "Happy_Orc",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "ragavanejoyer",
+          "Player2": "Neopolis",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "rastaf",
+          "Player2": "Kizaru_",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "reojund",
+          "Player2": "yolad",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Rhysiner",
+          "Player2": "Bosseidon",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "robfighting",
+          "Player2": "chagu",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "romariovidal",
+          "Player2": "kanican",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Schmeckles",
+          "Player2": "Sodeq",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "sGiuG",
+          "Player2": "Milkshake_",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "Sharkcaster_Mage",
+          "Player2": "tataku",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "silviawataru",
+          "Player2": "Maartene",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Sommertroll",
+          "Player2": "jjkbb2005",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Soondubu",
+          "Player2": "MahfuzVanGogh",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "Sorivid",
+          "Player2": "sandahl123",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "stormstorm",
+          "Player2": "WanderingOnes",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "stu909090",
+          "Player2": "Bigandhard",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "tA326_",
+          "Player2": "J.A.Eliso",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "TheDingoKing",
+          "Player2": "Luminati",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "TheJunkDog",
+          "Player2": "duke12",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "theMutz",
+          "Player2": "thescuba96",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "ThreeApes1312",
+          "Player2": "Vash963",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "TonyScapone",
+          "Player2": "JohnDoe397",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "TooPoorToPlay",
+          "Player2": "Tappedkitty2",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "Triac",
+          "Player2": "Demian77",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "TrueFuturism",
+          "Player2": "firstshot",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "tyaburi",
+          "Player2": "manohito",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "UniqueUsername3",
+          "Player2": "Rhett7",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "Unlif3",
+          "Player2": "Sisifo94",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Valimoth",
+          "Player2": "Elioda",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "VCnet",
+          "Player2": "Mikebrav",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "WeareVenom",
+          "Player2": "Olle0032",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Why5oSerious",
+          "Player2": "Mistakenn",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "wonderPreaux",
+          "Player2": "hsrmg7",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "wooop_orc",
+          "Player2": "choutin",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "xJCloud",
+          "Player2": "FreakNightmare",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "yriel",
+          "Player2": "Serosocram",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Zeect",
+          "Player2": "Piiinooo",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "ZeeSeeKay",
+          "Player2": "Zoza",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Zhemint",
+          "Player2": "Venom01",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "zNoodz",
+          "Player2": "fingers1991",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "zturchan",
+          "Player2": "Capriccioso",
+          "Result": "2-0-0"
+        }
+      ]
+    },
+    {
+      "RoundName": "Round 2",
+      "RoundType": "Swiss",
+      "Matches": [
+        {
+          "Player1": "_Arise",
+          "Player2": "daglit92",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "_Atraxa_",
+          "Player2": "dgreen16",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "_Horror",
+          "Player2": "JPA93",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "Ak4suk1",
+          "Player2": "Univerce",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Ale_Mtg",
+          "Player2": "Bigandhard",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "alicoco",
+          "Player2": "danlogan",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Althayos",
+          "Player2": "rootpon",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Ark4n",
+          "Player2": "Elioda",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Auripower",
+          "Player2": "Erik157751",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "Avperwat",
+          "Player2": "TrueHero",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "Bails76",
+          "Player2": "duckduckmongoose",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Benat",
+          "Player2": "TheGrimLavamancer",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "benfig112798",
+          "Player2": "justFeather",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "blademagician",
+          "Player2": "tataku",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "blakemlee",
+          "Player2": "viktor_von_muerte",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Blauwe_Smurf",
+          "Player2": "grindstone-cowboy",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "Boin",
+          "Player2": "Bosh N Roll",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Bonfigs",
+          "Player2": "HamburgerJung",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Cena",
+          "Player2": "harmonywoods",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "ch4rm2nd0r",
+          "Player2": "optivial",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "ChargingB",
+          "Player2": "motown4",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "CJBS",
+          "Player2": "KadettiKersantti",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "cthulhudude23",
+          "Player2": "mrchocolate",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "daibloXSC",
+          "Player2": "Olle0032",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Dark_Shine",
+          "Player2": "chagu",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Delthar",
+          "Player2": "romariovidal",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "Didackith",
+          "Player2": "Kako_Ferrer",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Diomed_Tidid",
+          "Player2": "lordoflifegain",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "DrPP",
+          "Player2": "Piiinooo",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Dubter",
+          "Player2": "MATTOMARINAIO",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "Durotan97",
+          "Player2": "nk20",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "easymoneymarksman",
+          "Player2": "Didgeridude",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "einstein9998",
+          "Player2": "Unlif3",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "fclyra",
+          "Player2": "Enrichetta",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "firstshot",
+          "Player2": "PabloDoritos",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "FrankHolmquist",
+          "Player2": "Cachorrowo",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Fransadness",
+          "Player2": "robfighting",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "FreakNightmare",
+          "Player2": "GieralK",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "galatriste",
+          "Player2": "hermanomlg",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "GoblinK1ng",
+          "Player2": "Tetsubou",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "golphinus",
+          "Player2": "Vlalutscher",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Granham",
+          "Player2": "badgods",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "gucci_gabe",
+          "Player2": "Teyvindara",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "GuildMasterboros7",
+          "Player2": "LucasG1ggs",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Gunks",
+          "Player2": "empiricism",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Happy_Orc",
+          "Player2": "Sergio702",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "himihimi",
+          "Player2": "Vash963",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "HJ_Kaiser",
+          "Player2": "Tappedkitty2",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "HoldTheElle",
+          "Player2": "Mimmo_Scarcella",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "HouseOfManaMTG",
+          "Player2": "Rhysiner",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "hsrmg7",
+          "Player2": "acorn_locker",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "huanhuanhuan",
+          "Player2": "ReformedPaolo",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "HyuugaHeir",
+          "Player2": "sandahl123",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "IamActuallyLvL1",
+          "Player2": "mw_94gA",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "iamyep",
+          "Player2": "VCnet",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Ibaitor",
+          "Player2": "BG_HoLex",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Imiak",
+          "Player2": "albertosd87",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "Imperia86",
+          "Player2": "Burioso",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "jayrod115",
+          "Player2": "Sharkcaster_Mage",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "jjkbb2005",
+          "Player2": "Bosseidon",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "John1111",
+          "Player2": "lylogoyf",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "JohnDoe397",
+          "Player2": "pepeteam",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Just_Roll",
+          "Player2": "uburdub",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "kanican",
+          "Player2": "Maartene",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Karazu",
+          "Player2": "hugofreitas1",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "King Feeble",
+          "Player2": "MahfuzVanGogh",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Kizaru_",
+          "Player2": "Carroz",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "komattaman",
+          "Player2": "choutin",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Laszlo157",
+          "Player2": "OSCA66",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "lifeisaresource",
+          "Player2": "photolytic",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "lillo6",
+          "Player2": "yolad",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "Magic_Dads71522",
+          "Player2": "VitorCarvalho01",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "mami",
+          "Player2": "Makros21",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Manatome",
+          "Player2": "reojund",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Martinho1111",
+          "Player2": "stormstorm",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "masakitaro",
+          "Player2": "J.A.Eliso",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "MatheusPonciano",
+          "Player2": "Luminati",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Matiuzzzo",
+          "Player2": "NAMELESSYU",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "Mav40121",
+          "Player2": "Ozymandias17",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "MDecker",
+          "Player2": "Navas",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "meanfannypack",
+          "Player2": "jessy_samek",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "Milkshake_",
+          "Player2": "LarthPursenas",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "minyafriend",
+          "Player2": "Giox96",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Misplacedginger",
+          "Player2": "DawsonCreep",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Mistakenn",
+          "Player2": "RogueUrmel1",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "misteriggins",
+          "Player2": "duke12",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "mmapson125",
+          "Player2": "WanderingOnes",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "moon11",
+          "Player2": "LVGS",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "moreno13",
+          "Player2": "Sodeq",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Munchlax446",
+          "Player2": "Killabee",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "N01",
+          "Player2": "eneges",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "NathanLipetz",
+          "Player2": "2plus2isfive",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Nazka",
+          "Player2": "DemianDesposito10",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "nedyahiske",
+          "Player2": "walrusmadness",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "newbrak",
+          "Player2": "ShadowTitan1",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "NuBlkAu",
+          "Player2": "Bryzem1",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "Oceansoul92",
+          "Player2": "zNoodz",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "oosunq",
+          "Player2": "Kihara_Works",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Otazz",
+          "Player2": "Carlone90",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "pacoelflaco",
+          "Player2": "Doc_B",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Pankakese",
+          "Player2": "Pe_Efi",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "PedraStone",
+          "Player2": "DropRegretRepeat",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "Peppembr",
+          "Player2": "DominiqueTutor",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "PieGonti",
+          "Player2": "stu909090",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "Pmizz",
+          "Player2": "Zoza",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "Profff",
+          "Player2": "Azombra",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "ragavanejoyer",
+          "Player2": "IsolatedSystem",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "rastaf",
+          "Player2": "MatthewS325",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "Robjob4",
+          "Player2": "sedotwc",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "rSea",
+          "Player2": "TooPoorToPlay",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "runkor",
+          "Player2": "fatumi",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Schmeckles",
+          "Player2": "frekinsmart",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "Serosocram",
+          "Player2": "McWinSauce",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "sGiuG",
+          "Player2": "Dabol-R",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "silviawataru",
+          "Player2": "Zeect",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "Sisifo94",
+          "Player2": "PekkaChu",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "SknerusMcKwacz",
+          "Player2": "4FunNoWin",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Soondubu",
+          "Player2": "Wooded_Raptus",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "strochfi",
+          "Player2": "manohito",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "tA326_",
+          "Player2": "musasabi",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Takizawa",
+          "Player2": "ARAPAKO",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "TheDingoKing",
+          "Player2": "Why5oSerious",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "theMutz",
+          "Player2": "kozz27",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "thescuba96",
+          "Player2": "ingroguham",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "ThreeApes1312",
+          "Player2": "gzy120",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "TonyScapone",
+          "Player2": "Sorivid",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Triac",
+          "Player2": "FrankDallas22",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "TrueFuturism",
+          "Player2": "Gabri091",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "tyaburi",
+          "Player2": "Depian",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "UniqueUsername3",
+          "Player2": "Mikebrav",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Valimoth",
+          "Player2": "vdboule",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "WeareVenom",
+          "Player2": "Rhett7",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "wingzerofnc",
+          "Player2": "Aced5",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "wonderPreaux",
+          "Player2": "Sommertroll",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "wooop_orc",
+          "Player2": "Jumba",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "xhpc007",
+          "Player2": "nao_xx",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "xJCloud",
+          "Player2": "helvetti",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "yama33",
+          "Player2": "Neopolis",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "yriel",
+          "Player2": "TheJunkDog",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "ZeeSeeKay",
+          "Player2": "kasa",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Zhemint",
+          "Player2": "ElCucuy",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Zolgia108",
+          "Player2": "thomps-a-whomps",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "zturchan",
+          "Player2": "demmers",
+          "Result": "0-2-0"
+        }
+      ]
+    },
+    {
+      "RoundName": "Round 3",
+      "RoundType": "Swiss",
+      "Matches": [
+        {
+          "Player1": "_Arise",
+          "Player2": "Giox96",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "_Horror",
+          "Player2": "Teyvindara",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "Ak4suk1",
+          "Player2": "daibloXSC",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "albertosd87",
+          "Player2": "tyaburi",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "Ale_Mtg",
+          "Player2": "Azombra",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "ARAPAKO",
+          "Player2": "Makros21",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Ark4n",
+          "Player2": "Tappedkitty2",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Avperwat",
+          "Player2": "Bosseidon",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Bails76",
+          "Player2": "_Atraxa_",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Benat",
+          "Player2": "Fransadness",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Bigandhard",
+          "Player2": "Elioda",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "blademagician",
+          "Player2": "TrueHero",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "Blauwe_Smurf",
+          "Player2": "empiricism",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "Boin",
+          "Player2": "Profff",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Bonfigs",
+          "Player2": "golphinus",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Bosh N Roll",
+          "Player2": "helvetti",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Bryzem1",
+          "Player2": "TrueFuturism",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Carlone90",
+          "Player2": "blakemlee",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "Cena",
+          "Player2": "jayrod115",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "ChargingB",
+          "Player2": "Granham",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "cthulhudude23",
+          "Player2": "alicoco",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "danlogan",
+          "Player2": "ejk",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "DawsonCreep",
+          "Player2": "HoldTheElle",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Didackith",
+          "Player2": "daglit92",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Didgeridude",
+          "Player2": "gzy120",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "Dubter",
+          "Player2": "nedyahiske",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "duckduckmongoose",
+          "Player2": "ElCucuy",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "easymoneymarksman",
+          "Player2": "justFeather",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "einstein9998",
+          "Player2": "viktor_von_muerte",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Enrichetta",
+          "Player2": "oosunq",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "FrankHolmquist",
+          "Player2": "demmers",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "FreakNightmare",
+          "Player2": "Diomed_Tidid",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "frekinsmart",
+          "Player2": "jessy_samek",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "GoblinK1ng",
+          "Player2": "KadettiKersantti",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "gucci_gabe",
+          "Player2": "King Feeble",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "GuildMasterboros7",
+          "Player2": "yolad",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Gunks",
+          "Player2": "ragavanejoyer",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "HamburgerJung",
+          "Player2": "lylogoyf",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "harmonywoods",
+          "Player2": "mrchocolate",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "hermanomlg",
+          "Player2": "Neopolis",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "HJ_Kaiser",
+          "Player2": "John1111",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "HouseOfManaMTG",
+          "Player2": "CJBS",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "hsrmg7",
+          "Player2": "zNoodz",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "hugofreitas1",
+          "Player2": "Navas",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "HyuugaHeir",
+          "Player2": "Depian",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "IamActuallyLvL1",
+          "Player2": "fclyra",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "iamyep",
+          "Player2": "himihimi",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Ibaitor",
+          "Player2": "JohnDoe397",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Imiak",
+          "Player2": "misteriggins",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Imperia86",
+          "Player2": "LucasG1ggs",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "ingroguham",
+          "Player2": "BG_HoLex",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "J.A.Eliso",
+          "Player2": "Dabol-R",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Just_Roll",
+          "Player2": "mmapson125",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "kanican",
+          "Player2": "IsolatedSystem",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Karazu",
+          "Player2": "firstshot",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "kasa",
+          "Player2": "thescuba96",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Kizaru_",
+          "Player2": "dgreen16",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "LarthPursenas",
+          "Player2": "Olle0032",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Laszlo157",
+          "Player2": "FrankDallas22",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "lifeisaresource",
+          "Player2": "uburdub",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "lillo6",
+          "Player2": "nao_xx",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Magic_Dads71522",
+          "Player2": "Pankakese",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "mami",
+          "Player2": "kozz27",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Manatome",
+          "Player2": "vdboule",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Martinho1111",
+          "Player2": "huanhuanhuan",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "masakitaro",
+          "Player2": "Delthar",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "MatheusPonciano",
+          "Player2": "nk20",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Matiuzzzo",
+          "Player2": "RogueUrmel1",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Mav40121",
+          "Player2": "Zeect",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "MDecker",
+          "Player2": "moreno13",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "meanfannypack",
+          "Player2": "Ozymandias17",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "Mikebrav",
+          "Player2": "Pmizz",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Milkshake_",
+          "Player2": "Why5oSerious",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "minyafriend",
+          "Player2": "grindstone-cowboy",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Misplacedginger",
+          "Player2": "MatthewS325",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "moon11",
+          "Player2": "TheGrimLavamancer",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Munchlax446",
+          "Player2": "jjkbb2005",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "N01",
+          "Player2": "Soondubu",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "NathanLipetz",
+          "Player2": "reojund",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "Nazka",
+          "Player2": "strochfi",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "newbrak",
+          "Player2": "badgods",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "NuBlkAu",
+          "Player2": "Auripower",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Oceansoul92",
+          "Player2": "komattaman",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Otazz",
+          "Player2": "VitorCarvalho01",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "pacoelflaco",
+          "Player2": "DrPP",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "PedraStone",
+          "Player2": "Burioso",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Peppembr",
+          "Player2": "Unlif3",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "photolytic",
+          "Player2": "musasabi",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "PieGonti",
+          "Player2": "Happy_Orc",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "rastaf",
+          "Player2": "Aced5",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Rhett7",
+          "Player2": "Zolgia108",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "rSea",
+          "Player2": "Pe_Efi",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "runkor",
+          "Player2": "Gabri091",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "sandahl123",
+          "Player2": "Piiinooo",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Schmeckles",
+          "Player2": "Kako_Ferrer",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Serosocram",
+          "Player2": "NAMELESSYU",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "sGiuG",
+          "Player2": "mw_94gA",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Sharkcaster_Mage",
+          "Player2": "OSCA66",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Sommertroll",
+          "Player2": "Robjob4",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Sorivid",
+          "Player2": "motown4",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "tA326_",
+          "Player2": "DropRegretRepeat",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Takizawa",
+          "Player2": "robfighting",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "TheDingoKing",
+          "Player2": "Mistakenn",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "TheJunkDog",
+          "Player2": "Cachorrowo",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "theMutz",
+          "Player2": "stormstorm",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "ThreeApes1312",
+          "Player2": "Valimoth",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "TonyScapone",
+          "Player2": "MATTOMARINAIO",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "TooPoorToPlay",
+          "Player2": "choutin",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Triac",
+          "Player2": "Dark_Shine",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "UniqueUsername3",
+          "Player2": "silviawataru",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Vash963",
+          "Player2": "DominiqueTutor",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "VCnet",
+          "Player2": "Sisifo94",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Vlalutscher",
+          "Player2": "SknerusMcKwacz",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "WeareVenom",
+          "Player2": "stu909090",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "wingzerofnc",
+          "Player2": "Erik157751",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "wonderPreaux",
+          "Player2": "JPA93",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "wooop_orc",
+          "Player2": "ch4rm2nd0r",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "xhpc007",
+          "Player2": "MahfuzVanGogh",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "xJCloud",
+          "Player2": "galatriste",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "yama33",
+          "Player2": "PabloDoritos",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "yriel",
+          "Player2": "romariovidal",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "ZeeSeeKay",
+          "Player2": "benfig112798",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Zhemint",
+          "Player2": "Durotan97",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Zoza",
+          "Player2": "Rhysiner",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "zturchan",
+          "Player2": "Althayos",
+          "Result": "2-0-0"
+        }
+      ]
+    },
+    {
+      "RoundName": "Round 4",
+      "RoundType": "Swiss",
+      "Matches": [
+        {
+          "Player1": "_Arise",
+          "Player2": "stu909090",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "_Horror",
+          "Player2": "helvetti",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "Ak4suk1",
+          "Player2": "CJBS",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "alicoco",
+          "Player2": "King Feeble",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Althayos",
+          "Player2": "Mistakenn",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "ARAPAKO",
+          "Player2": "firstshot",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "Ark4n",
+          "Player2": "Bosh N Roll",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Auripower",
+          "Player2": "Burioso",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Azombra",
+          "Player2": "Sisifo94",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "Bails76",
+          "Player2": "Granham",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Benat",
+          "Player2": "lifeisaresource",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "benfig112798",
+          "Player2": "_Atraxa_",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Bigandhard",
+          "Player2": "gzy120",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "blademagician",
+          "Player2": "Kako_Ferrer",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Blauwe_Smurf",
+          "Player2": "Carlone90",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Bryzem1",
+          "Player2": "TonyScapone",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "ChargingB",
+          "Player2": "John1111",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "cthulhudude23",
+          "Player2": "Navas",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "daglit92",
+          "Player2": "Enrichetta",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "DawsonCreep",
+          "Player2": "Ale_Mtg",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "demmers",
+          "Player2": "hermanomlg",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Dubter",
+          "Player2": "Happy_Orc",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "duckduckmongoose",
+          "Player2": "ingroguham",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "easymoneymarksman",
+          "Player2": "photolytic",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "einstein9998",
+          "Player2": "VCnet",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "ejk",
+          "Player2": "huanhuanhuan",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "empiricism",
+          "Player2": "vdboule",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "fclyra",
+          "Player2": "Vash963",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "FrankDallas22",
+          "Player2": "Ibaitor",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "FrankHolmquist",
+          "Player2": "Peppembr",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "galatriste",
+          "Player2": "kasa",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Giox96",
+          "Player2": "Dark_Shine",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "GoblinK1ng",
+          "Player2": "hugofreitas1",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "golphinus",
+          "Player2": "blakemlee",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "grindstone-cowboy",
+          "Player2": "Durotan97",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "GuildMasterboros7",
+          "Player2": "Sommertroll",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "harmonywoods",
+          "Player2": "MDecker",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "HJ_Kaiser",
+          "Player2": "Didackith",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "HouseOfManaMTG",
+          "Player2": "Manatome",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "HyuugaHeir",
+          "Player2": "Delthar",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "IamActuallyLvL1",
+          "Player2": "gucci_gabe",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Imiak",
+          "Player2": "uburdub",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "Imperia86",
+          "Player2": "ThreeApes1312",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "J.A.Eliso",
+          "Player2": "VitorCarvalho01",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "jayrod115",
+          "Player2": "hsrmg7",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "jjkbb2005",
+          "Player2": "lillo6",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Just_Roll",
+          "Player2": "HamburgerJung",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "justFeather",
+          "Player2": "newbrak",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "Karazu",
+          "Player2": "Unlif3",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Kizaru_",
+          "Player2": "DropRegretRepeat",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "komattaman",
+          "Player2": "Rhett7",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "LucasG1ggs",
+          "Player2": "Pe_Efi",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "mami",
+          "Player2": "Takizawa",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "Martinho1111",
+          "Player2": "TrueFuturism",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "masakitaro",
+          "Player2": "Gabri091",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "MatthewS325",
+          "Player2": "MatheusPonciano",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Mav40121",
+          "Player2": "minyafriend",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "meanfannypack",
+          "Player2": "DominiqueTutor",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Mikebrav",
+          "Player2": "Matiuzzzo",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "Milkshake_",
+          "Player2": "Gunks",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Misplacedginger",
+          "Player2": "tyaburi",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "moon11",
+          "Player2": "FreakNightmare",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "mrchocolate",
+          "Player2": "strochfi",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "Munchlax446",
+          "Player2": "albertosd87",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "N01",
+          "Player2": "MATTOMARINAIO",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "nedyahiske",
+          "Player2": "romariovidal",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "nk20",
+          "Player2": "motown4",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "NuBlkAu",
+          "Player2": "danlogan",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Oceansoul92",
+          "Player2": "frekinsmart",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Otazz",
+          "Player2": "musasabi",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "PabloDoritos",
+          "Player2": "viktor_von_muerte",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "pacoelflaco",
+          "Player2": "TrueHero",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "PedraStone",
+          "Player2": "JPA93",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "PieGonti",
+          "Player2": "badgods",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Pmizz",
+          "Player2": "Didgeridude",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "rastaf",
+          "Player2": "himihimi",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Robjob4",
+          "Player2": "lylogoyf",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "rSea",
+          "Player2": "robfighting",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "runkor",
+          "Player2": "reojund",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "sandahl123",
+          "Player2": "Depian",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Schmeckles",
+          "Player2": "Nazka",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Serosocram",
+          "Player2": "kanican",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "sGiuG",
+          "Player2": "Ozymandias17",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Sharkcaster_Mage",
+          "Player2": "Valimoth",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "silviawataru",
+          "Player2": "LarthPursenas",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "stormstorm",
+          "Player2": "ragavanejoyer",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "tA326_",
+          "Player2": "Boin",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "Tappedkitty2",
+          "Player2": "NathanLipetz",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "TheDingoKing",
+          "Player2": "ElCucuy",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "TheGrimLavamancer",
+          "Player2": "Avperwat",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "TheJunkDog",
+          "Player2": "Sorivid",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "theMutz",
+          "Player2": "wingzerofnc",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "TooPoorToPlay",
+          "Player2": "Erik157751",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Triac",
+          "Player2": "Profff",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "UniqueUsername3",
+          "Player2": "Fransadness",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Vlalutscher",
+          "Player2": "Teyvindara",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Why5oSerious",
+          "Player2": "Zoza",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "wonderPreaux",
+          "Player2": "Bonfigs",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "wooop_orc",
+          "Player2": "Magic_Dads71522",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "xJCloud",
+          "Player2": "Laszlo157",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "yama33",
+          "Player2": "IsolatedSystem",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "yriel",
+          "Player2": "WeareVenom",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Zeect",
+          "Player2": "jessy_samek",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "ZeeSeeKay",
+          "Player2": "Cena",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Zhemint",
+          "Player2": "iamyep",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "zNoodz",
+          "Player2": "mmapson125",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "zturchan",
+          "Player2": "xhpc007",
+          "Result": "2-1-0"
+        }
+      ]
+    },
+    {
+      "RoundName": "Round 5",
+      "RoundType": "Swiss",
+      "Matches": [
+        {
+          "Player1": "_Arise",
+          "Player2": "FrankDallas22",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "_Atraxa_",
+          "Player2": "Giox96",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "_Horror",
+          "Player2": "Dark_Shine",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Ak4suk1",
+          "Player2": "PedraStone",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "alicoco",
+          "Player2": "runkor",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "Althayos",
+          "Player2": "nk20",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "ARAPAKO",
+          "Player2": "lillo6",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Ark4n",
+          "Player2": "zturchan",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Avperwat",
+          "Player2": "huanhuanhuan",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "Azombra",
+          "Player2": "LarthPursenas",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "benfig112798",
+          "Player2": "lifeisaresource",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "blademagician",
+          "Player2": "ragavanejoyer",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "Boin",
+          "Player2": "Milkshake_",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Bonfigs",
+          "Player2": "gucci_gabe",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Bosh N Roll",
+          "Player2": "newbrak",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Bryzem1",
+          "Player2": "Benat",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "Carlone90",
+          "Player2": "Pmizz",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Cena",
+          "Player2": "Rhett7",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "ChargingB",
+          "Player2": "empiricism",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "cthulhudude23",
+          "Player2": "IamActuallyLvL1",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "danlogan",
+          "Player2": "GuildMasterboros7",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "DawsonCreep",
+          "Player2": "MatthewS325",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Dubter",
+          "Player2": "Vash963",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "duckduckmongoose",
+          "Player2": "himihimi",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "easymoneymarksman",
+          "Player2": "Zeect",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "ejk",
+          "Player2": "xhpc007",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "fclyra",
+          "Player2": "Schmeckles",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "firstshot",
+          "Player2": "Sisifo94",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Fransadness",
+          "Player2": "strochfi",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "GoblinK1ng",
+          "Player2": "nedyahiske",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "HamburgerJung",
+          "Player2": "Ibaitor",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "harmonywoods",
+          "Player2": "tyaburi",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "HJ_Kaiser",
+          "Player2": "Triac",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "HouseOfManaMTG",
+          "Player2": "demmers",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "iamyep",
+          "Player2": "Sharkcaster_Mage",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "Imiak",
+          "Player2": "Auripower",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "Imperia86",
+          "Player2": "Valimoth",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "jayrod115",
+          "Player2": "Blauwe_Smurf",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "jjkbb2005",
+          "Player2": "Robjob4",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Just_Roll",
+          "Player2": "Laszlo157",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "justFeather",
+          "Player2": "viktor_von_muerte",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Karazu",
+          "Player2": "Sommertroll",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Kizaru_",
+          "Player2": "N01",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "komattaman",
+          "Player2": "hugofreitas1",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Magic_Dads71522",
+          "Player2": "Delthar",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "mami",
+          "Player2": "MatheusPonciano",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Manatome",
+          "Player2": "HyuugaHeir",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Martinho1111",
+          "Player2": "hsrmg7",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "masakitaro",
+          "Player2": "Erik157751",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Matiuzzzo",
+          "Player2": "albertosd87",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "MDecker",
+          "Player2": "jessy_samek",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "meanfannypack",
+          "Player2": "vdboule",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Mikebrav",
+          "Player2": "LucasG1ggs",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "minyafriend",
+          "Player2": "frekinsmart",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Misplacedginger",
+          "Player2": "FrankHolmquist",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "mmapson125",
+          "Player2": "NathanLipetz",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "moon11",
+          "Player2": "Ozymandias17",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "mrchocolate",
+          "Player2": "VitorCarvalho01",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Munchlax446",
+          "Player2": "Navas",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Nazka",
+          "Player2": "DropRegretRepeat",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "NuBlkAu",
+          "Player2": "Takizawa",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Oceansoul92",
+          "Player2": "Didackith",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "Otazz",
+          "Player2": "Teyvindara",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "PabloDoritos",
+          "Player2": "J.A.Eliso",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "pacoelflaco",
+          "Player2": "Sorivid",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "PieGonti",
+          "Player2": "Serosocram",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Profff",
+          "Player2": "sandahl123",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "rastaf",
+          "Player2": "stormstorm",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "robfighting",
+          "Player2": "ingroguham",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "rSea",
+          "Player2": "Enrichetta",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "sGiuG",
+          "Player2": "golphinus",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "silviawataru",
+          "Player2": "TrueFuturism",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "tA326_",
+          "Player2": "Peppembr",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Tappedkitty2",
+          "Player2": "ElCucuy",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "TheDingoKing",
+          "Player2": "uburdub",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "TheGrimLavamancer",
+          "Player2": "Bigandhard",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "TheJunkDog",
+          "Player2": "helvetti",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "theMutz",
+          "Player2": "Zhemint",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "ThreeApes1312",
+          "Player2": "musasabi",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "TonyScapone",
+          "Player2": "UniqueUsername3",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "TooPoorToPlay",
+          "Player2": "daglit92",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "VCnet",
+          "Player2": "stu909090",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Vlalutscher",
+          "Player2": "Gunks",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "WeareVenom",
+          "Player2": "Granham",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Why5oSerious",
+          "Player2": "einstein9998",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "wingzerofnc",
+          "Player2": "galatriste",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "wonderPreaux",
+          "Player2": "ZeeSeeKay",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "wooop_orc",
+          "Player2": "grindstone-cowboy",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "xJCloud",
+          "Player2": "Bails76",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "yama33",
+          "Player2": "blakemlee",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "yriel",
+          "Player2": "Mav40121",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "zNoodz",
+          "Player2": "photolytic",
+          "Result": "2-0-0"
+        }
+      ]
+    },
+    {
+      "RoundName": "Round 6",
+      "RoundType": "Swiss",
+      "Matches": [
+        {
+          "Player1": "_Horror",
+          "Player2": "Vash963",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Ak4suk1",
+          "Player2": "ChargingB",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Althayos",
+          "Player2": "Zeect",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "ARAPAKO",
+          "Player2": "Azombra",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Ark4n",
+          "Player2": "Sharkcaster_Mage",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Auripower",
+          "Player2": "TheGrimLavamancer",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "Avperwat",
+          "Player2": "Didgeridude",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "benfig112798",
+          "Player2": "GoblinK1ng",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "blademagician",
+          "Player2": "PabloDoritos",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "blakemlee",
+          "Player2": "TrueFuturism",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "Blauwe_Smurf",
+          "Player2": "ElCucuy",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Bonfigs",
+          "Player2": "TheDingoKing",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Bosh N Roll",
+          "Player2": "frekinsmart",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "cthulhudude23",
+          "Player2": "xJCloud",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "danlogan",
+          "Player2": "ThreeApes1312",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "DawsonCreep",
+          "Player2": "Bails76",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Didackith",
+          "Player2": "Benat",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "easymoneymarksman",
+          "Player2": "Bryzem1",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "fclyra",
+          "Player2": "Laszlo157",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "FrankDallas22",
+          "Player2": "zNoodz",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Fransadness",
+          "Player2": "Bigandhard",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Giox96",
+          "Player2": "Magic_Dads71522",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "grindstone-cowboy",
+          "Player2": "Rhett7",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "gucci_gabe",
+          "Player2": "alicoco",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "harmonywoods",
+          "Player2": "wingzerofnc",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "himihimi",
+          "Player2": "helvetti",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "HJ_Kaiser",
+          "Player2": "meanfannypack",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "hsrmg7",
+          "Player2": "stormstorm",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "hugofreitas1",
+          "Player2": "Ozymandias17",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "IamActuallyLvL1",
+          "Player2": "Triac",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "iamyep",
+          "Player2": "jjkbb2005",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Imiak",
+          "Player2": "Enrichetta",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Imperia86",
+          "Player2": "moon11",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "jayrod115",
+          "Player2": "daglit92",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Just_Roll",
+          "Player2": "galatriste",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "justFeather",
+          "Player2": "NathanLipetz",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Karazu",
+          "Player2": "Milkshake_",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Kizaru_",
+          "Player2": "Sorivid",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "komattaman",
+          "Player2": "duckduckmongoose",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "lillo6",
+          "Player2": "J.A.Eliso",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "mami",
+          "Player2": "Delthar",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Manatome",
+          "Player2": "runkor",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "masakitaro",
+          "Player2": "sandahl123",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "MatheusPonciano",
+          "Player2": "Erik157751",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Matiuzzzo",
+          "Player2": "jessy_samek",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Mav40121",
+          "Player2": "Cena",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "MDecker",
+          "Player2": "lifeisaresource",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Mikebrav",
+          "Player2": "Carlone90",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "mrchocolate",
+          "Player2": "Sisifo94",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Munchlax446",
+          "Player2": "TonyScapone",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "N01",
+          "Player2": "HyuugaHeir",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Nazka",
+          "Player2": "VCnet",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "newbrak",
+          "Player2": "huanhuanhuan",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "NuBlkAu",
+          "Player2": "golphinus",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Oceansoul92",
+          "Player2": "Gunks",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Otazz",
+          "Player2": "firstshot",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "pacoelflaco",
+          "Player2": "Granham",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "PedraStone",
+          "Player2": "GuildMasterboros7",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "photolytic",
+          "Player2": "Robjob4",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "PieGonti",
+          "Player2": "minyafriend",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Pmizz",
+          "Player2": "musasabi",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Profff",
+          "Player2": "Ibaitor",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "rastaf",
+          "Player2": "_Arise",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "robfighting",
+          "Player2": "xhpc007",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "rSea",
+          "Player2": "ejk",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Schmeckles",
+          "Player2": "Peppembr",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Serosocram",
+          "Player2": "empiricism",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "sGiuG",
+          "Player2": "nedyahiske",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "silviawataru",
+          "Player2": "uburdub",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "tA326_",
+          "Player2": "einstein9998",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Takizawa",
+          "Player2": "Dubter",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Tappedkitty2",
+          "Player2": "Sommertroll",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "TheJunkDog",
+          "Player2": "strochfi",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "theMutz",
+          "Player2": "Boin",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "TooPoorToPlay",
+          "Player2": "demmers",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "UniqueUsername3",
+          "Player2": "HamburgerJung",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Vlalutscher",
+          "Player2": "_Atraxa_",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "Why5oSerious",
+          "Player2": "ragavanejoyer",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "wonderPreaux",
+          "Player2": "FrankHolmquist",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "wooop_orc",
+          "Player2": "Martinho1111",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "yama33",
+          "Player2": "albertosd87",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "yriel",
+          "Player2": "Misplacedginger",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "ZeeSeeKay",
+          "Player2": "HouseOfManaMTG",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Zhemint",
+          "Player2": "WeareVenom",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "zturchan",
+          "Player2": "MatthewS325",
+          "Result": "2-0-0"
+        }
+      ]
+    },
+    {
+      "RoundName": "Round 7",
+      "RoundType": "Swiss",
+      "Matches": [
+        {
+          "Player1": "_Arise",
+          "Player2": "grindstone-cowboy",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "alicoco",
+          "Player2": "newbrak",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Althayos",
+          "Player2": "Sorivid",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Ark4n",
+          "Player2": "Ak4suk1",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Auripower",
+          "Player2": "blademagician",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "Bails76",
+          "Player2": "runkor",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "benfig112798",
+          "Player2": "Triac",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "blakemlee",
+          "Player2": "PabloDoritos",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Blauwe_Smurf",
+          "Player2": "robfighting",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Bonfigs",
+          "Player2": "IamActuallyLvL1",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Bosh N Roll",
+          "Player2": "ChargingB",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "Carlone90",
+          "Player2": "Robjob4",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Cena",
+          "Player2": "ragavanejoyer",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "daglit92",
+          "Player2": "zNoodz",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "danlogan",
+          "Player2": "Serosocram",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "duckduckmongoose",
+          "Player2": "Ibaitor",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "easymoneymarksman",
+          "Player2": "Otazz",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "einstein9998",
+          "Player2": "silviawataru",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "fclyra",
+          "Player2": "TooPoorToPlay",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "FrankDallas22",
+          "Player2": "TheGrimLavamancer",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "FrankHolmquist",
+          "Player2": "GuildMasterboros7",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Fransadness",
+          "Player2": "MatheusPonciano",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "galatriste",
+          "Player2": "_Horror",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Giox96",
+          "Player2": "sandahl123",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "gucci_gabe",
+          "Player2": "Gunks",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "HamburgerJung",
+          "Player2": "ejk",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "HJ_Kaiser",
+          "Player2": "jayrod115",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "HouseOfManaMTG",
+          "Player2": "harmonywoods",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "hsrmg7",
+          "Player2": "wingzerofnc",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "hugofreitas1",
+          "Player2": "strochfi",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "iamyep",
+          "Player2": "golphinus",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Imiak",
+          "Player2": "HyuugaHeir",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Imperia86",
+          "Player2": "lifeisaresource",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Just_Roll",
+          "Player2": "Schmeckles",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "justFeather",
+          "Player2": "photolytic",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Karazu",
+          "Player2": "DawsonCreep",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "komattaman",
+          "Player2": "minyafriend",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Laszlo157",
+          "Player2": "moon11",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Magic_Dads71522",
+          "Player2": "lillo6",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "mami",
+          "Player2": "Milkshake_",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Martinho1111",
+          "Player2": "Tappedkitty2",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "MatthewS325",
+          "Player2": "Dubter",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Mav40121",
+          "Player2": "Benat",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "MDecker",
+          "Player2": "Takizawa",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "meanfannypack",
+          "Player2": "Matiuzzzo",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Mikebrav",
+          "Player2": "TrueFuturism",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Misplacedginger",
+          "Player2": "Kizaru_",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "mmapson125",
+          "Player2": "huanhuanhuan",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "mrchocolate",
+          "Player2": "himihimi",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Munchlax446",
+          "Player2": "zturchan",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "N01",
+          "Player2": "WeareVenom",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Nazka",
+          "Player2": "pacoelflaco",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "NuBlkAu",
+          "Player2": "xJCloud",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Oceansoul92",
+          "Player2": "Manatome",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "PedraStone",
+          "Player2": "firstshot",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Peppembr",
+          "Player2": "Rhett7",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Pmizz",
+          "Player2": "ElCucuy",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Profff",
+          "Player2": "Zeect",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "rSea",
+          "Player2": "_Atraxa_",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "stormstorm",
+          "Player2": "ARAPAKO",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "tA326_",
+          "Player2": "GoblinK1ng",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "TheJunkDog",
+          "Player2": "masakitaro",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "theMutz",
+          "Player2": "rastaf",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "ThreeApes1312",
+          "Player2": "Avperwat",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "TonyScapone",
+          "Player2": "TheDingoKing",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "UniqueUsername3",
+          "Player2": "sGiuG",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Vlalutscher",
+          "Player2": "VCnet",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Why5oSerious",
+          "Player2": "Granham",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "wonderPreaux",
+          "Player2": "Boin",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "wooop_orc",
+          "Player2": "Bryzem1",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "yama33",
+          "Player2": "empiricism",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "yriel",
+          "Player2": "cthulhudude23",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "ZeeSeeKay",
+          "Player2": "Didackith",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Zhemint",
+          "Player2": "PieGonti",
+          "Result": "1-2-0"
+        }
+      ]
+    },
+    {
+      "RoundName": "Round 8",
+      "RoundType": "Swiss",
+      "Matches": [
+        {
+          "Player1": "Ak4suk1",
+          "Player2": "FrankHolmquist",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Ark4n",
+          "Player2": "rastaf",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Auripower",
+          "Player2": "stormstorm",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Avperwat",
+          "Player2": "PabloDoritos",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "benfig112798",
+          "Player2": "N01",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "blademagician",
+          "Player2": "duckduckmongoose",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "blakemlee",
+          "Player2": "Ibaitor",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Blauwe_Smurf",
+          "Player2": "alicoco",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Bonfigs",
+          "Player2": "PieGonti",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Bosh N Roll",
+          "Player2": "galatriste",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Cena",
+          "Player2": "ChargingB",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "cthulhudude23",
+          "Player2": "fclyra",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "daglit92",
+          "Player2": "MatheusPonciano",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "DawsonCreep",
+          "Player2": "TooPoorToPlay",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "easymoneymarksman",
+          "Player2": "mami",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "ejk",
+          "Player2": "Robjob4",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "golphinus",
+          "Player2": "silviawataru",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "GuildMasterboros7",
+          "Player2": "ARAPAKO",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "HJ_Kaiser",
+          "Player2": "pacoelflaco",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "HouseOfManaMTG",
+          "Player2": "GoblinK1ng",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "hsrmg7",
+          "Player2": "runkor",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "HyuugaHeir",
+          "Player2": "Dubter",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "IamActuallyLvL1",
+          "Player2": "Boin",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Imiak",
+          "Player2": "hugofreitas1",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Imperia86",
+          "Player2": "meanfannypack",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "jayrod115",
+          "Player2": "Gunks",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Just_Roll",
+          "Player2": "einstein9998",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "justFeather",
+          "Player2": "ragavanejoyer",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Kizaru_",
+          "Player2": "gucci_gabe",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "komattaman",
+          "Player2": "Bryzem1",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "lifeisaresource",
+          "Player2": "grindstone-cowboy",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "lillo6",
+          "Player2": "ElCucuy",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Magic_Dads71522",
+          "Player2": "robfighting",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Manatome",
+          "Player2": "iamyep",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Martinho1111",
+          "Player2": "Benat",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Matiuzzzo",
+          "Player2": "strochfi",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "MatthewS325",
+          "Player2": "Mikebrav",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Mav40121",
+          "Player2": "Munchlax446",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "MDecker",
+          "Player2": "TheDingoKing",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Milkshake_",
+          "Player2": "Peppembr",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Misplacedginger",
+          "Player2": "tA326_",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "mmapson125",
+          "Player2": "Pmizz",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "NathanLipetz",
+          "Player2": "Carlone90",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "Nazka",
+          "Player2": "mrchocolate",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Oceansoul92",
+          "Player2": "harmonywoods",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "PedraStone",
+          "Player2": "HamburgerJung",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "rSea",
+          "Player2": "Althayos",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Schmeckles",
+          "Player2": "Sorivid",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Serosocram",
+          "Player2": "Profff",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "sGiuG",
+          "Player2": "Fransadness",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Takizawa",
+          "Player2": "moon11",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "TheJunkDog",
+          "Player2": "_Arise",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "theMutz",
+          "Player2": "Karazu",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "ThreeApes1312",
+          "Player2": "Rhett7",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "TonyScapone",
+          "Player2": "zNoodz",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Triac",
+          "Player2": "Otazz",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "UniqueUsername3",
+          "Player2": "yama33",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "VCnet",
+          "Player2": "photolytic",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Vlalutscher",
+          "Player2": "Giox96",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "WeareVenom",
+          "Player2": "minyafriend",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Why5oSerious",
+          "Player2": "Tappedkitty2",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "wingzerofnc",
+          "Player2": "Laszlo157",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "wonderPreaux",
+          "Player2": "Didackith",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "wooop_orc",
+          "Player2": "NuBlkAu",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "xJCloud",
+          "Player2": "FrankDallas22",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "yriel",
+          "Player2": "ZeeSeeKay",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Zhemint",
+          "Player2": "Bails76",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "zturchan",
+          "Player2": "danlogan",
+          "Result": "2-0-0"
+        }
+      ]
+    },
+    {
+      "RoundName": "Round 9",
+      "RoundType": "Swiss",
+      "Matches": [
+        {
+          "Player1": "_Arise",
+          "Player2": "silviawataru",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "alicoco",
+          "Player2": "VCnet",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Ark4n",
+          "Player2": "Misplacedginger",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Auripower",
+          "Player2": "Carlone90",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Benat",
+          "Player2": "Why5oSerious",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "benfig112798",
+          "Player2": "Althayos",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Blauwe_Smurf",
+          "Player2": "Milkshake_",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Bryzem1",
+          "Player2": "Nazka",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Cena",
+          "Player2": "Ak4suk1",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "cthulhudude23",
+          "Player2": "Didackith",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "daglit92",
+          "Player2": "Sorivid",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "danlogan",
+          "Player2": "ARAPAKO",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "easymoneymarksman",
+          "Player2": "Zhemint",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "ejk",
+          "Player2": "lillo6",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Fransadness",
+          "Player2": "Magic_Dads71522",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "GoblinK1ng",
+          "Player2": "zturchan",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "golphinus",
+          "Player2": "HamburgerJung",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "gucci_gabe",
+          "Player2": "Bosh N Roll",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "HJ_Kaiser",
+          "Player2": "wingzerofnc",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "HouseOfManaMTG",
+          "Player2": "UniqueUsername3",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "hsrmg7",
+          "Player2": "Bails76",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "hugofreitas1",
+          "Player2": "blakemlee",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "HyuugaHeir",
+          "Player2": "galatriste",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "IamActuallyLvL1",
+          "Player2": "DawsonCreep",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "iamyep",
+          "Player2": "GuildMasterboros7",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Imiak",
+          "Player2": "yama33",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Imperia86",
+          "Player2": "blademagician",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "jayrod115",
+          "Player2": "Boin",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "justFeather",
+          "Player2": "FrankHolmquist",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Karazu",
+          "Player2": "Kizaru_",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "komattaman",
+          "Player2": "MDecker",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "lifeisaresource",
+          "Player2": "Mikebrav",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "mami",
+          "Player2": "TooPoorToPlay",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Martinho1111",
+          "Player2": "Manatome",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "MatheusPonciano",
+          "Player2": "Avperwat",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Mav40121",
+          "Player2": "Bonfigs",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "meanfannypack",
+          "Player2": "Tappedkitty2",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "minyafriend",
+          "Player2": "Matiuzzzo",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "mmapson125",
+          "Player2": "Gunks",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Munchlax446",
+          "Player2": "fclyra",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "NathanLipetz",
+          "Player2": "Ibaitor",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "NuBlkAu",
+          "Player2": "N01",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Otazz",
+          "Player2": "Profff",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "PedraStone",
+          "Player2": "FrankDallas22",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Peppembr",
+          "Player2": "mrchocolate",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Pmizz",
+          "Player2": "Robjob4",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "rastaf",
+          "Player2": "harmonywoods",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "rSea",
+          "Player2": "Just_Roll",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Schmeckles",
+          "Player2": "MatthewS325",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Serosocram",
+          "Player2": "photolytic",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "sGiuG",
+          "Player2": "Takizawa",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "stormstorm",
+          "Player2": "Rhett7",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "TheJunkDog",
+          "Player2": "PieGonti",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "ThreeApes1312",
+          "Player2": "grindstone-cowboy",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "TonyScapone",
+          "Player2": "pacoelflaco",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Triac",
+          "Player2": "Vlalutscher",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "WeareVenom",
+          "Player2": "Laszlo157",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "wonderPreaux",
+          "Player2": "Oceansoul92",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "xJCloud",
+          "Player2": "tA326_",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "yriel",
+          "Player2": "wooop_orc",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "ZeeSeeKay",
+          "Player2": "theMutz",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "zNoodz",
+          "Player2": "Giox96",
+          "Result": "2-1-0"
+        }
+      ]
+    },
+    {
+      "RoundName": "Round 10",
+      "RoundType": "Top8",
+      "Matches": [
+        {
+          "Player1": "Mav40121",
+          "Player2": "cthulhudude23",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "wonderPreaux",
+          "Player2": "Ark4n",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "wooop_orc",
+          "Player2": "ZeeSeeKay",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "yriel",
+          "Player2": "Cena",
+          "Result": "2-0-0"
+        }
+      ]
+    },
+    {
+      "RoundName": "Round 11",
+      "RoundType": "Top8",
+      "Matches": [
+        {
+          "Player1": "wooop_orc",
+          "Player2": "wonderPreaux",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "yriel",
+          "Player2": "Mav40121",
+          "Result": "2-0-0"
+        }
+      ]
+    },
+    {
+      "RoundName": "Round 12",
+      "RoundType": "Top8",
+      "Matches": [
+        {
+          "Player1": "yriel",
+          "Player2": "wooop_orc",
+          "Result": "2-0-0"
+        }
+      ]
+    }
+  ]
+}

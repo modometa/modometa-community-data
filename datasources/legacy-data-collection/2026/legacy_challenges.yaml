@@ -1,5 +1,5 @@
 # Legacy Challenges 2026 - LDC Google Sheet Mapping
-# Generated from official MTGO tournament calendar.
+# Generated from official MTGO tournament calendar and LDC Google Drive.
 #
 # Schema per entry:
 #   date: Tournament date (YYYY-MM-DD)
@@ -1602,4 +1602,151 @@ legacy-challenge-32-2026-11-0112857405:
   name: 'Legacy Challenge 32'
   uri: 'https://www.mtgo.com/decklist/legacy-challenge-32-2026-11-0112857405'
   sheet_id: '1AJDQdrvRt172j3ScsVtlXAUj_CJ6d1DhiTNGu_TxRPI'
+  tab: 'Match Up Input'
+
+legacy-challenge-32-2026-11-0312857422:
+  date: '2026-11-03'
+  name: 'Legacy Challenge 32'
+  uri: 'https://www.mtgo.com/decklist/legacy-challenge-32-2026-11-0312857422'
+  sheet_id: '1IOhnQn78GLqpT7BN7A8UnX4CgziEl0qzW4WzeXvLkzA'
+  tab: 'Match Up Input'
+
+legacy-challenge-16-2026-11-0412857730:
+  date: '2026-11-04'
+  name: 'Legacy Challenge 16'
+  uri: 'https://www.mtgo.com/decklist/legacy-challenge-16-2026-11-0412857730'
+  sheet_id: '1cpMKbTF4ca7pA-qEA-P4u4zB-03zmGgZM-9Ab8oejxY'
+  tab: 'Match Up Input'
+
+legacy-challenge-32-2026-11-0712857681:
+  date: '2026-11-07'
+  name: 'Legacy Challenge 32'
+  uri: 'https://www.mtgo.com/decklist/legacy-challenge-32-2026-11-0712857681'
+  sheet_id: '1U3kOuT7CVBLqV3nHyAIckBDZdLjrWE4bIjb8cNK-F28'
+  tab: 'Match Up Input'
+
+legacy-challenge-32-2026-11-0712857685:
+  date: '2026-11-07'
+  name: 'Legacy Challenge 32'
+  uri: 'https://www.mtgo.com/decklist/legacy-challenge-32-2026-11-0712857685'
+  sheet_id: '1reO4DIRBPTDSiIMMrL4mHFtx20TG1E7BsIZa5_0eDV4'
+  tab: 'Match Up Input'
+
+legacy-challenge-16-2026-11-0812857693:
+  date: '2026-11-08'
+  name: 'Legacy Challenge 16'
+  uri: 'https://www.mtgo.com/decklist/legacy-challenge-16-2026-11-0812857693'
+  sheet_id: '1HoFfBDmX1Mo8EISifT2rDpdkqa9Tmz629FZkNLcWpRE'
+  tab: 'Match Up Input'
+
+legacy-challenge-32-2026-11-0812857698:
+  date: '2026-11-08'
+  name: 'Legacy Challenge 32'
+  uri: 'https://www.mtgo.com/decklist/legacy-challenge-32-2026-11-0812857698'
+  sheet_id: '1u7PLOQKvJRytNr2mGaOwxzwsbNNcQ46h3D_7xVjWT4g'
+  tab: 'Match Up Input'
+
+legacy-challenge-32-2026-11-1012857715:
+  date: '2026-11-10'
+  name: 'Legacy Challenge 32'
+  uri: 'https://www.mtgo.com/decklist/legacy-challenge-32-2026-11-1012857715'
+  sheet_id: '1U8rHwgEBTUzaARKjl7J5Tb_uLplEGewIUHmIUTW-ry8'
+  tab: 'Match Up Input'
+
+legacy-challenge-32-2026-11-1112858084:
+  date: '2026-11-11'
+  name: 'Legacy Challenge 32'
+  uri: 'https://www.mtgo.com/decklist/legacy-challenge-32-2026-11-1112858084'
+  sheet_id: '1TWRn33gTS4lhrPQw8RWUFuQRgepnry5Do8t7O7ixNIk'
+  tab: 'Match Up Input'
+
+legacy-challenge-32-2026-11-1412858102:
+  date: '2026-11-14'
+  name: 'Legacy Challenge 32'
+  uri: 'https://www.mtgo.com/decklist/legacy-challenge-32-2026-11-1412858102'
+  sheet_id: '17OZtJLJS8WEcCPGYQ9Yi6wBxsV1uutTjE3w1-bmcnIQ'
+  tab: 'Match Up Input'
+
+legacy-challenge-32-2026-11-1412858106:
+  date: '2026-11-14'
+  name: 'Legacy Challenge 32'
+  uri: 'https://www.mtgo.com/decklist/legacy-challenge-32-2026-11-1412858106'
+  sheet_id: '1jD-XAMG89kkvmy4Gc8MSKkgucXEzthENEVgjtqNCijs'
+  tab: 'Match Up Input'
+
+legacy-challenge-16-2026-11-1512858114:
+  date: '2026-11-15'
+  name: 'Legacy Challenge 16'
+  uri: 'https://www.mtgo.com/decklist/legacy-challenge-16-2026-11-1512858114'
+  sheet_id: '1KUyxILgXPJQsfpB2etFJxRw4VqurEzEu-EKyAoCKW34'
+  tab: 'Match Up Input'
+
+legacy-challenge-32-2026-11-1512858119:
+  date: '2026-11-15'
+  name: 'Legacy Challenge 32'
+  uri: 'https://www.mtgo.com/decklist/legacy-challenge-32-2026-11-1512858119'
+  sheet_id: '14Gzdhp5EiBKJHd8rjg_rl0LtqnqrSZiL7xmuPhOWO7Y'
+  tab: 'Match Up Input'
+
+legacy-challenge-32-2026-11-1712858136:
+  date: '2026-11-17'
+  name: 'Legacy Challenge 32'
+  uri: 'https://www.mtgo.com/decklist/legacy-challenge-32-2026-11-1712858136'
+  sheet_id: '1EHnIbE1bHqPz4D9tRPAjmkBxijbNkT0C2ijjIV15ovw'
+  tab: 'Match Up Input'
+
+legacy-challenge-32-2026-11-2112858932:
+  date: '2026-11-21'
+  name: 'Legacy Challenge 32'
+  uri: 'https://www.mtgo.com/decklist/legacy-challenge-32-2026-11-2112858932'
+  sheet_id: '1jgrHR7ULhMZeOck7HputfwARZ4Vir_knpAaZlIwVIYQ'
+  tab: 'Match Up Input'
+
+legacy-challenge-32-2026-11-2112858936:
+  date: '2026-11-21'
+  name: 'Legacy Challenge 32'
+  uri: 'https://www.mtgo.com/decklist/legacy-challenge-32-2026-11-2112858936'
+  sheet_id: '1C7AFdGaZ1JiZyA0XZtWs_HM5sTkfFnrFonLyIMstPVM'
+  tab: 'Match Up Input'
+
+legacy-challenge-16-2026-11-2212858944:
+  date: '2026-11-22'
+  name: 'Legacy Challenge 16'
+  uri: 'https://www.mtgo.com/decklist/legacy-challenge-16-2026-11-2212858944'
+  sheet_id: '1UspKg8isSpLYazfAiERuYPG1dD4_Uxrii_J6rRE2dyM'
+  tab: 'Match Up Input'
+
+legacy-challenge-32-2026-11-2212858949:
+  date: '2026-11-22'
+  name: 'Legacy Challenge 32'
+  uri: 'https://www.mtgo.com/decklist/legacy-challenge-32-2026-11-2212858949'
+  sheet_id: '1C9A9iEpUNmZ-iBR8IYijlHLNAyH1HP0CvkneAEHZYKQ'
+  tab: 'Match Up Input'
+
+legacy-showcase-challenge-2026-11-2212858913:
+  date: '2026-11-22'
+  name: 'Legacy Showcase Challenge'
+  uri: 'https://www.mtgo.com/decklist/legacy-showcase-challenge-2026-11-2212858913'
+  sheet_id: '18bXDH8fLqVJXiCipZgF3M2EN6Sw6-U70r6VJ8FNQDI0'
+  tab: 'Match Up Input'
+
+legacy-challenge-32-2026-11-2412858966:
+  date: '2026-11-24'
+  name: 'Legacy Challenge 32'
+  uri: 'https://www.mtgo.com/decklist/legacy-challenge-32-2026-11-2412858966'
+  sheet_id: null
+  tab: 'Match Up Input'
+
+legacy-challenge-32-2026-11-2512859847:
+  date: '2026-11-25'
+  name: 'Legacy Challenge 32'
+  uri: 'https://www.mtgo.com/decklist/legacy-challenge-32-2026-11-2512859847'
+  sheet_id: null
+  tab: 'Match Up Input'
+
+legacy-challenge-32-2026-11-2812859865:
+  date: '2026-11-28'
+  name: 'Legacy Challenge 32'
+  uri: 'https://www.mtgo.com/decklist/legacy-challenge-32-2026-11-2812859865'
+  sheet_id: null
   tab: 'Match Up Input'
