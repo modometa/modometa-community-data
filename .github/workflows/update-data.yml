@@ -33,21 +33,41 @@ jobs:
       - name: Install dependencies
         run: uv sync
 
-      - name: Pull recent and unprocessed Legacy challenges
+      - name: Update Legacy challenge mappings and pull matches
         env:
           USER_AGENT: ${{ vars.USER_AGENT }}
         run: |
-          START_DATE=$(date --date="a week ago" "+%Y-%m-%d")
+          CURRENT_YEAR=$(date -u "+%Y")
+          START_YEAR=$(date -u --date="14 days ago" "+%Y")
+          if [ "${START_YEAR}" != "${CURRENT_YEAR}" ]; then
+            echo "Updating Legacy challenge YAML for ${START_YEAR}..."
+            uv run pull-ldc --update-yaml "${START_YEAR}"
+          fi
+          echo "Updating Legacy challenge YAML for ${CURRENT_YEAR}..."
+          uv run pull-ldc --update-yaml "${CURRENT_YEAR}"
+          uv run pull-ldc --validate
+
+          START_DATE=$(date -u --date="a week ago" "+%Y-%m-%d")
           echo "Reprocessing Legacy challenges since ${START_DATE}..."
           uv run pull-ldc --force --start-date="${START_DATE}"
           echo "Processing all remaining unprocessed Legacy challenges..."
           uv run pull-ldc
 
-      - name: Pull recent and unprocessed Vintage challenges
+      - name: Update Vintage challenge mappings and pull matches
         env:
           USER_AGENT: ${{ vars.USER_AGENT }}
         run: |
-          START_DATE=$(date --date="a week ago" "+%Y-%m-%d")
+          CURRENT_YEAR=$(date -u "+%Y")
+          START_YEAR=$(date -u --date="14 days ago" "+%Y")
+          if [ "${START_YEAR}" != "${CURRENT_YEAR}" ]; then
+            echo "Updating Vintage challenge YAML for ${START_YEAR}..."
+            uv run pull-vmc --update-yaml "${START_YEAR}"
+          fi
+          echo "Updating Vintage challenge YAML for ${CURRENT_YEAR}..."
+          uv run pull-vmc --update-yaml "${CURRENT_YEAR}"
+          uv run pull-vmc --validate
+
+          START_DATE=$(date -u --date="a week ago" "+%Y-%m-%d")
           echo "Reprocessing Vintage challenges since ${START_DATE}..."
           uv run pull-vmc --force --start-date="${START_DATE}"
           echo "Processing all remaining unprocessed Vintage challenges..."

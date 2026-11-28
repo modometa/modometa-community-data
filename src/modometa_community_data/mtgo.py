@@ -1,6 +1,8 @@
 """MTGO official web scrapers and tournament calendar helpers."""
 
+import json
 import logging
+import re
 import time
 import urllib.parse
 from typing import Any
@@ -14,6 +16,85 @@ from modometa_community_data.common import USER_AGENT
 logger = logging.getLogger(__name__)
 
 MTGO_CALENDAR_URL = "https://www.mtgo.com/decklists/{year}/{month:02d}"
+MTGO_DECKLIST_DATA_RE = re.compile(r"window\.MTGO\.decklists\.data\s*=\s*")
+
+
+def extract_mtgo_decklist_players(html_text: str) -> set[str]:
+    """Extract lowercase MTGO player usernames from an official MTGO decklist page.
+
+    Parses the embedded ``window.MTGO.decklists.data`` JSON object and unions
+    player names from ``standings`` (``login_name``) and ``decklists``
+    (``player``). Reading ``standings`` ensures we still capture player rosters
+    for events where MTGO publishes standings without decklists.
+    """
+    match = MTGO_DECKLIST_DATA_RE.search(html_text)
+    if not match:
+        return set()
+
+    decoder = json.JSONDecoder()
+    try:
+        data, _ = decoder.raw_decode(html_text, match.end())
+    except json.JSONDecodeError as exc:
+        logger.warning("Failed to decode window.MTGO.decklists.data JSON: %s", exc)
+        return set()
+
+    if not isinstance(data, dict):
+        return set()
+
+    players: set[str] = set()
+    for entry in data.get("standings") or []:
+        if isinstance(entry, dict):
+            name = str(entry.get("login_name") or "").strip().lower()
+            if name:
+                players.add(name)
+
+    for entry in data.get("decklists") or []:
+        if isinstance(entry, dict):
+            name = str(entry.get("player") or "").strip().lower()
+            if name:
+                players.add(name)
+
+    return players
+
+
+def fetch_mtgo_decklist_players(
+    uri: str,
+    session: requests.Session | None = None,
+    max_retries: int = 2,
+) -> set[str] | None:
+    """Fetch official MTGO player usernames from a tournament decklist page.
+
+    Retries transient fetch errors up to ``max_retries`` times (default 2, i.e.
+    up to 3 total attempts). Returns ``None`` and logs a warning if all attempts
+    fail.
+    """
+    session = session or requests.Session()
+    session.headers.setdefault("User-Agent", USER_AGENT)
+
+    total_attempts = max(1, max_retries + 1)
+    for attempt in range(total_attempts):
+        try:
+            resp = session.get(uri, timeout=30)
+            resp.raise_for_status()
+            return extract_mtgo_decklist_players(resp.text)
+        except Exception as exc:
+            if attempt < total_attempts - 1:
+                logger.debug(
+                    "Attempt %d/%d failed for %s: %s; retrying...",
+                    attempt + 1,
+                    total_attempts,
+                    uri,
+                    exc,
+                )
+                time.sleep(1 * (attempt + 1))
+            else:
+                logger.warning(
+                    "Failed to fetch MTGO decklist page %s after %d attempt(s): %s",
+                    uri,
+                    total_attempts,
+                    exc,
+                )
+    return None
 
 
 def fetch_mtgo_calendar_challenges(

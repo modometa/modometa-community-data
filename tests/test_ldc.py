@@ -8,10 +8,15 @@ import yaml
 from modometa_community_data.ldc import USER_AGENT
 from modometa_community_data.ldc import deduce_swiss_rounds
 from modometa_community_data.ldc import dump_challenges_yaml
+from modometa_community_data.ldc import extract_ldc_sheet_players_and_completeness
+from modometa_community_data.ldc import fetch_ldc_drive_sheets
 from modometa_community_data.ldc import fetch_mtgo_calendar_challenges
 from modometa_community_data.ldc import fetch_sheet_csv
+from modometa_community_data.ldc import list_drive_folder
 from modometa_community_data.ldc import main
+from modometa_community_data.ldc import match_challenges_to_drive_sheets
 from modometa_community_data.ldc import parse_date
+from modometa_community_data.ldc import parse_drive_sheet_date
 from modometa_community_data.ldc import parse_ldc_sheet_csv
 from modometa_community_data.ldc import parse_match_result
 from modometa_community_data.ldc import process_challenge
@@ -261,6 +266,10 @@ def test_update_yaml_for_year(tmp_path):
             "modometa_community_data.ldc.fetch_mtgo_calendar_challenges",
             return_value=mock_events,
         ),
+        patch(
+            "modometa_community_data.ldc.fetch_ldc_drive_sheets",
+            return_value=[],
+        ),
     ):
         out_path = update_yaml_for_year(2025)
         assert out_path.exists()
@@ -391,3 +400,320 @@ def test_main_slug_before_start_date(monkeypatch):
         main()
     assert exc_info.value.code == 0
     mock_process.assert_not_called()
+
+
+def test_parse_drive_sheet_date():
+    assert parse_drive_sheet_date("Legacy Challenge 32 1/14/2026 *NO MERGE*") == (
+        datetime.date(2026, 1, 14)
+    )
+    assert parse_drive_sheet_date("Legacy Challenge 11/8/2026") == datetime.date(
+        2026, 11, 8
+    )
+    assert parse_drive_sheet_date("Legacy Challenge 32 10/5/25 - 1") == datetime.date(
+        2025, 10, 5
+    )
+    assert parse_drive_sheet_date("Legacy Challenge no date") is None
+    assert parse_drive_sheet_date("Legacy Challenge 13/45/2026") is None
+
+
+def test_list_drive_folder_parses_folders_and_sheets():
+    html = """
+    <html><body>
+      <a href="https://drive.google.com/drive/folders/folder_2026">2026</a>
+      <a href="https://drive.google.com/drive/folders/folder_archived">Archived Documents</a>
+      <a href="https://docs.google.com/spreadsheets/d/sheet_abc123/edit?usp=drive_web">Legacy Challenge 32 11/7/2026</a>
+      <a href="https://docs.google.com/spreadsheets/d/sheet_abc123/edit?usp=drive_web">Legacy Challenge 32 11/7/2026</a>
+    </body></html>
+    """
+    mock_resp = MagicMock()
+    mock_resp.text = html
+    mock_resp.raise_for_status.return_value = None
+    mock_session = MagicMock()
+    mock_session.get.return_value = mock_resp
+
+    folders, sheets = list_drive_folder("root_id", session=mock_session)
+    assert folders == [
+        {"id": "folder_2026", "name": "2026"},
+        {"id": "folder_archived", "name": "Archived Documents"},
+    ]
+    assert sheets == [{"id": "sheet_abc123", "name": "Legacy Challenge 32 11/7/2026"}]
+
+
+def test_fetch_ldc_drive_sheets_only_year_folders_and_recurses():
+    folder_contents = {
+        "root": (
+            [
+                {"id": "f_2025", "name": "2025"},
+                {"id": "f_2026", "name": "2026"},
+                {"id": "f_archived", "name": "Archived Documents"},
+                {"id": "f_paper", "name": "Paper Events"},
+                {"id": "f_weekly", "name": "Weekly Data Sheets"},
+            ],
+            [{"id": "s_combined", "name": "Combined Metagame Sheet - 2025/2026"}],
+        ),
+        "f_2026": (
+            [
+                {"id": "f_may", "name": "5 - May"},
+                {"id": "f_nov", "name": "11 - November"},
+            ],
+            [],
+        ),
+        "f_may": (
+            [{"id": "f_preban", "name": "Pre Oops Ban"}],
+            [{"id": "s_may20", "name": "Legacy Challenge 32 5/20/2026"}],
+        ),
+        "f_preban": (
+            [],
+            [{"id": "s_may02", "name": "Legacy Challenge 32 5/2/2026"}],
+        ),
+        "f_nov": (
+            [],
+            [{"id": "s_nov07", "name": "Legacy Challenge 32 11/7/2026"}],
+        ),
+        "f_2025": (
+            [{"id": "f_dec25", "name": "12 - December"}],
+            [],
+        ),
+        "f_dec25": (
+            [],
+            [{"id": "s_dec31", "name": "Legacy Challenge 32 12/31/2025"}],
+        ),
+    }
+
+    visited_calls = []
+
+    def fake_list(fid, session=None):
+        visited_calls.append(fid)
+        return folder_contents[fid]
+
+    with patch("modometa_community_data.ldc.list_drive_folder", side_effect=fake_list):
+        sheets = fetch_ldc_drive_sheets(
+            2026, root_folder_id="root", include_prev_year_december=False
+        )
+        assert [s["sheet_id"] for s in sheets] == ["s_may20", "s_may02", "s_nov07"]
+        assert "f_archived" not in visited_calls
+        assert "f_paper" not in visited_calls
+        assert "f_weekly" not in visited_calls
+        assert "f_2025" not in visited_calls
+
+        visited_calls.clear()
+        sheets_with_dec = fetch_ldc_drive_sheets(
+            2026, root_folder_id="root", include_prev_year_december=True
+        )
+        assert {s["sheet_id"] for s in sheets_with_dec} == {
+            "s_may20",
+            "s_may02",
+            "s_nov07",
+            "s_dec31",
+        }
+
+
+def _build_complete_csv(players: list[str], num_rounds: int = 4) -> str:
+    """Build a complete symmetric Match Up Input CSV for testing."""
+    header = ["Player", "Archetype"]
+    for r in range(1, num_rounds + 1):
+        header.extend([f"Round {r}", ""])
+    lines = [",".join(header)]
+    n = len(players)
+    for i, p in enumerate(players):
+        row = [p, "Tempo"]
+        for r in range(num_rounds):
+            opp_idx = (i ^ (1 << (r % 3))) % n
+            if opp_idx == i:
+                opp_idx = (i + 1) % n
+            score = "2-0" if i < opp_idx else "0-2"
+            row.extend([players[opp_idx], score])
+        lines.append(",".join(row))
+    return "\n".join(lines) + "\n"
+
+
+def test_extract_ldc_sheet_players_and_completeness():
+    players = [f"Player{i}" for i in range(1, 9)]
+    complete_csv = _build_complete_csv(players, num_rounds=3)
+
+    with patch(
+        "modometa_community_data.ldc.fetch_sheet_csv", return_value=complete_csv
+    ):
+        roster, is_complete, reason = extract_ldc_sheet_players_and_completeness("s1")
+        assert is_complete is True
+        assert reason == ""
+        assert roster == {p.lower() for p in players}
+
+    # Partially filled: players present, only 1 round of matches (expected >= 3)
+    partial_csv = _build_complete_csv(players, num_rounds=1)
+    with patch("modometa_community_data.ldc.fetch_sheet_csv", return_value=partial_csv):
+        roster, is_complete, reason = extract_ldc_sheet_players_and_completeness("s2")
+        assert is_complete is False
+        assert "round(s)" in reason
+        assert roster == {p.lower() for p in players}
+
+    # Empty matches
+    empty_matches_csv = "Player,Archetype,Round 1,\n" + "\n".join(
+        f"{p},Tempo,," for p in players
+    )
+    with patch(
+        "modometa_community_data.ldc.fetch_sheet_csv", return_value=empty_matches_csv
+    ):
+        roster, is_complete, reason = extract_ldc_sheet_players_and_completeness("s3")
+        assert is_complete is False
+        assert "no matches" in reason
+
+
+def test_match_challenges_to_drive_sheets_verifies_players_and_rollover(caplog):
+    p_fri = {f"fri_p{i}" for i in range(1, 11)}
+    p_sat = {f"sat_p{i}" for i in range(1, 11)}
+    p_sun = {f"sun_p{i}" for i in range(1, 11)}
+    p_other = {f"other_p{i}" for i in range(1, 11)}
+
+    events = {
+        "legacy-challenge-32-2026-11-071": {
+            "date": "2026-11-07",
+            "name": "Legacy Challenge 32",
+            "uri": "https://www.mtgo.com/decklist/ev1",
+            "sheet_id": None,
+            "tab": "Match Up Input",
+        },
+        "legacy-challenge-32-2026-11-072": {
+            "date": "2026-11-07",
+            "name": "Legacy Challenge 32",
+            "uri": "https://www.mtgo.com/decklist/ev2",
+            "sheet_id": None,
+            "tab": "Match Up Input",
+        },
+        "legacy-challenge-32-2026-11-081": {
+            "date": "2026-11-08",
+            "name": "Legacy Challenge 32",
+            "uri": "https://www.mtgo.com/decklist/ev_timeout",
+            "sheet_id": None,
+            "tab": "Match Up Input",
+        },
+        "legacy-challenge-32-2026-11-101": {
+            "date": "2026-11-10",
+            "name": "Legacy Challenge 32",
+            "uri": "https://www.mtgo.com/decklist/ev_mismatch",
+            "sheet_id": None,
+            "tab": "Match Up Input",
+        },
+        "legacy-challenge-32-2026-11-121": {
+            "date": "2026-11-12",
+            "name": "Legacy Challenge 32",
+            "uri": "https://www.mtgo.com/decklist/ev_partial",
+            "sheet_id": None,
+            "tab": "Match Up Input",
+        },
+    }
+
+    drive_sheets = [
+        {
+            "sheet_id": "sheet_fri",
+            "name": "Legacy Challenge 32 11/6/2026",
+            "folder": "2026/11 - November",
+            "date": datetime.date(2026, 11, 6),
+        },
+        {
+            "sheet_id": "sheet_sat",
+            "name": "Legacy Challenge 32 11/7/2026",
+            "folder": "2026/11 - November",
+            "date": datetime.date(2026, 11, 7),
+        },
+        {
+            "sheet_id": "sheet_sun",
+            "name": "Legacy Challenge 11/8/2026",
+            "folder": "2026/11 - November",
+            "date": datetime.date(2026, 11, 8),
+        },
+        {
+            "sheet_id": "sheet_wrong",
+            "name": "Legacy Challenge 32 11/10/2026",
+            "folder": "2026/11 - November",
+            "date": datetime.date(2026, 11, 10),
+        },
+        {
+            "sheet_id": "sheet_partial",
+            "name": "Legacy Challenge 32 11/12/2026",
+            "folder": "2026/11 - November",
+            "date": datetime.date(2026, 11, 12),
+        },
+    ]
+
+    mtgo_map = {
+        "https://www.mtgo.com/decklist/ev1": p_fri,
+        "https://www.mtgo.com/decklist/ev2": p_sat,
+        "https://www.mtgo.com/decklist/ev_timeout": None,
+        "https://www.mtgo.com/decklist/ev_mismatch": p_sun,
+        "https://www.mtgo.com/decklist/ev_partial": p_sun,
+    }
+
+    sheet_map = {
+        "sheet_fri": (p_fri, True, ""),
+        "sheet_sat": (p_sat, True, ""),
+        "sheet_sun": (p_sun, True, ""),
+        "sheet_wrong": (p_other, True, ""),
+        "sheet_partial": (p_sun, False, "only 1 round(s) recorded"),
+    }
+
+    with (
+        patch(
+            "modometa_community_data.ldc.fetch_mtgo_decklist_players",
+            side_effect=lambda uri, **kw: mtgo_map[uri],
+        ),
+        patch(
+            "modometa_community_data.ldc.extract_ldc_sheet_players_and_completeness",
+            side_effect=lambda sid, **kw: sheet_map[sid],
+        ),
+    ):
+        matched = match_challenges_to_drive_sheets(events, drive_sheets)
+
+    assert matched == 2
+    assert events["legacy-challenge-32-2026-11-071"]["sheet_id"] == "sheet_fri"
+    assert events["legacy-challenge-32-2026-11-072"]["sheet_id"] == "sheet_sat"
+    assert events["legacy-challenge-32-2026-11-081"]["sheet_id"] is None
+    assert events["legacy-challenge-32-2026-11-101"]["sheet_id"] is None
+    assert events["legacy-challenge-32-2026-11-121"]["sheet_id"] is None
+    assert "No LDC sheet matched official MTGO players" in caplog.text
+    assert "partially filled" in caplog.text
+
+
+def test_match_challenges_to_drive_sheets_rejects_duplicate_matches(caplog):
+    roster = {f"p{i}" for i in range(1, 11)}
+    events = {
+        "slug-a": {
+            "date": "2026-11-14",
+            "name": "Legacy Challenge 32",
+            "uri": "https://www.mtgo.com/decklist/a",
+            "sheet_id": None,
+            "tab": "Match Up Input",
+        },
+        "slug-b": {
+            "date": "2026-11-14",
+            "name": "Legacy Challenge 32",
+            "uri": "https://www.mtgo.com/decklist/b",
+            "sheet_id": None,
+            "tab": "Match Up Input",
+        },
+    }
+    drive_sheets = [
+        {
+            "sheet_id": "sheet_only",
+            "name": "Legacy Challenge 32 11/14/2026",
+            "folder": "2026/11 - November",
+            "date": datetime.date(2026, 11, 14),
+        }
+    ]
+
+    with (
+        patch(
+            "modometa_community_data.ldc.fetch_mtgo_decklist_players",
+            return_value=roster,
+        ),
+        patch(
+            "modometa_community_data.ldc.extract_ldc_sheet_players_and_completeness",
+            return_value=(roster, True, ""),
+        ),
+    ):
+        matched = match_challenges_to_drive_sheets(events, drive_sheets)
+
+    assert matched == 0
+    assert events["slug-a"]["sheet_id"] is None
+    assert events["slug-b"]["sheet_id"] is None
+    assert "matched multiple MTGO events" in caplog.text

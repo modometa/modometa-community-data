@@ -12,7 +12,9 @@ from collections import defaultdict
 from pathlib import Path
 from typing import Any
 
+import requests
 import yaml
+from bs4 import BeautifulSoup
 
 from modometa_community_data.common import DEFAULT_USER_AGENT
 from modometa_community_data.common import REPO_ROOT
@@ -28,10 +30,14 @@ from modometa_community_data.common import parse_date
 from modometa_community_data.common import parse_match_result
 from modometa_community_data.mtgo import MTGO_CALENDAR_URL
 from modometa_community_data.mtgo import fetch_mtgo_calendar_challenges
+from modometa_community_data.mtgo import fetch_mtgo_decklist_players
 
 
 __all__ = [
+    "DEFAULT_LDC_TAB",
     "DEFAULT_USER_AGENT",
+    "DRIVE_EMBEDDED_FOLDER_URL",
+    "LDC_DRIVE_ROOT_FOLDER_ID",
     "MTGO_CALENDAR_URL",
     "REPO_ROOT",
     "REQUIRED_CHALLENGE_KEYS",
@@ -40,10 +46,16 @@ __all__ = [
     "USER_AGENT",
     "deduce_swiss_rounds",
     "dump_challenges_yaml",
+    "extract_ldc_sheet_players_and_completeness",
+    "fetch_ldc_drive_sheets",
     "fetch_mtgo_calendar_challenges",
+    "fetch_mtgo_decklist_players",
     "fetch_sheet_csv",
+    "list_drive_folder",
     "main",
+    "match_challenges_to_drive_sheets",
     "parse_date",
+    "parse_drive_sheet_date",
     "parse_ldc_sheet_csv",
     "parse_match_result",
     "process_challenge",
@@ -54,7 +66,409 @@ __all__ = [
 
 logger = logging.getLogger(__name__)
 
+# Public Legacy Data Collection Project (LDCP) Google Drive root folder.
+LDC_DRIVE_ROOT_FOLDER_ID = "1eX3hYT_iou09-xgrhScFvdz2ShIlS3EJ"
+
+# NOTE: Google Drive's `embeddedfolderview` endpoint is undocumented and not part
+# of an official Google Drive API. Its HTML format or availability could change
+# without notice. We use it so `pull-ldc` can discover public sheets with zero
+# API keys or OAuth setup.
+DRIVE_EMBEDDED_FOLDER_URL = (
+    "https://drive.google.com/embeddedfolderview?id={folder_id}#list"
+)
+
+DEFAULT_LDC_TAB = "Match Up Input"
 ROUND_HEADER_RE = re.compile(r"(?i)^round\s*(\d+)")
+DRIVE_YEAR_FOLDER_RE = re.compile(r"^\d{4}$")
+DRIVE_SHEET_DATE_RE = re.compile(r"(\d{1,2})/(\d{1,2})/(\d{2,4})")
+DRIVE_SHEET_HREF_RE = re.compile(r"/spreadsheets/d/([a-zA-Z0-9_-]+)")
+DRIVE_FOLDER_HREF_RE = re.compile(r"/folders/([a-zA-Z0-9_-]+)")
+
+# Player verification thresholds when matching Drive sheets to MTGO challenges.
+# True matches typically show ~100% overlap while same-day non-matches are <=15%.
+MIN_PLAYER_OVERLAP_RATIO = 0.85
+MIN_MTGO_PLAYERS_FOR_MATCH = 8
+
+
+def parse_drive_sheet_date(name: str) -> datetime.date | None:
+    """Parse an M/D/YYYY (or M/D/YY) date from an LDC Google Drive sheet title."""
+    match = DRIVE_SHEET_DATE_RE.search(name)
+    if not match:
+        return None
+    month, day, year = (int(g) for g in match.groups())
+    if year < 100:
+        year += 2000
+    try:
+        return datetime.date(year, month, day)
+    except ValueError:
+        return None
+
+
+def list_drive_folder(
+    folder_id: str,
+    session: requests.Session | None = None,
+) -> tuple[list[dict[str, str]], list[dict[str, str]]]:
+    """List direct child folders and Google Sheets in a public Google Drive folder.
+
+    Uses Google Drive's undocumented ``embeddedfolderview`` HTML endpoint so no
+    API credentials are required. Returns ``(folders, sheets)`` where each item
+    is ``{"id": str, "name": str}``.
+    """
+    session = session or requests.Session()
+    session.headers.setdefault("User-Agent", USER_AGENT)
+
+    url = DRIVE_EMBEDDED_FOLDER_URL.format(folder_id=folder_id)
+    logger.debug("Listing public Google Drive folder via embeddedfolderview: %s", url)
+    resp = session.get(url, timeout=30)
+    resp.raise_for_status()
+
+    soup = BeautifulSoup(resp.text, "html.parser")
+    folders: list[dict[str, str]] = []
+    sheets: list[dict[str, str]] = []
+    seen_folders: set[str] = set()
+    seen_sheets: set[str] = set()
+
+    for anchor in soup.select("a"):
+        href = str(anchor.get("href") or "")
+        name = anchor.get_text(strip=True)
+        if not href or not name:
+            continue
+
+        sheet_match = DRIVE_SHEET_HREF_RE.search(href)
+        if sheet_match:
+            sid = sheet_match.group(1)
+            if sid not in seen_sheets:
+                seen_sheets.add(sid)
+                sheets.append({"id": sid, "name": name})
+            continue
+
+        folder_match = DRIVE_FOLDER_HREF_RE.search(href)
+        if folder_match:
+            fid = folder_match.group(1)
+            if fid not in seen_folders:
+                seen_folders.add(fid)
+                folders.append({"id": fid, "name": name})
+
+    return folders, sheets
+
+
+def fetch_ldc_drive_sheets(
+    year: int,
+    session: requests.Session | None = None,
+    root_folder_id: str = LDC_DRIVE_ROOT_FOLDER_ID,
+    include_prev_year_december: bool = False,
+) -> list[dict[str, Any]]:
+    """Crawl the public LDC Drive folder to discover sheets for ``year``.
+
+    Only traverses 4-digit year folders (e.g. ``2025``, ``2026``, ``2027``)
+    under the LDC root folder and ignores all other top-level folders (such as
+    ``Archived Documents``, ``Paper Events``, or ``Weekly Data Sheets``).
+    Recurses into subfolders inside the year folder (such as monthly folders and
+    nested ``Pre-Ban`` / ``Pre Oops Ban`` folders).
+
+    Note: Relies on Google Drive's undocumented ``embeddedfolderview`` endpoint.
+    """
+    session = session or requests.Session()
+    session.headers.setdefault("User-Agent", USER_AGENT)
+
+    logger.info(
+        "Crawling LDC Google Drive folder for %d (root=%s)...",
+        year,
+        root_folder_id,
+    )
+    root_folders, _ = list_drive_folder(root_folder_id, session=session)
+
+    # Strictly restrict root traversal to 4-digit year folders (2025, 2026, 2027, ...).
+    year_folders = {
+        f["name"].strip(): f["id"]
+        for f in root_folders
+        if DRIVE_YEAR_FOLDER_RE.fullmatch(f["name"].strip())
+    }
+
+    target_year_str = str(year)
+    if target_year_str not in year_folders:
+        logger.warning(
+            "Year folder '%s' not found in LDC Google Drive root folder %s",
+            target_year_str,
+            root_folder_id,
+        )
+        return []
+
+    discovered: list[dict[str, Any]] = []
+    seen_sheet_ids: set[str] = set()
+    visited_folders: set[str] = set()
+
+    def _walk(fid: str, rel_path: str) -> None:
+        if fid in visited_folders:
+            return
+        visited_folders.add(fid)
+        subfolders, sheets = list_drive_folder(fid, session=session)
+        for sheet in sheets:
+            sid = sheet["id"]
+            if sid in seen_sheet_ids:
+                continue
+            seen_sheet_ids.add(sid)
+            discovered.append(
+                {
+                    "sheet_id": sid,
+                    "name": sheet["name"],
+                    "folder": rel_path,
+                    "date": parse_drive_sheet_date(sheet["name"]),
+                }
+            )
+        for sub in subfolders:
+            sub_path = f"{rel_path}/{sub['name']}" if rel_path else sub["name"]
+            _walk(sub["id"], sub_path)
+
+    _walk(year_folders[target_year_str], target_year_str)
+
+    # Handle year-boundary UTC rollover (Dec 31 US evening -> Jan 1 UTC) while
+    # still staying strictly within 4-digit year folders.
+    prev_year_str = str(year - 1)
+    if include_prev_year_december and prev_year_str in year_folders:
+        prev_subfolders, _ = list_drive_folder(
+            year_folders[prev_year_str], session=session
+        )
+        for sub in prev_subfolders:
+            sub_low = sub["name"].lower()
+            if "december" in sub_low or sub_low.startswith("12 "):
+                _walk(sub["id"], f"{prev_year_str}/{sub['name']}")
+
+    logger.info(
+        "Discovered %d Google Sheet(s) under LDC Drive folder '%s'",
+        len(discovered),
+        target_year_str,
+    )
+    return discovered
+
+
+def extract_ldc_sheet_players_and_completeness(
+    sheet_id: str,
+    tab: str = DEFAULT_LDC_TAB,
+    session: requests.Session | None = None,
+) -> tuple[set[str], bool, str]:
+    """Fetch an LDC sheet's match tab and return ``(players_lower, is_complete, reason)``.
+
+    Rejects sheets that appear empty or partially filled (e.g. missing matches
+    or fewer recorded rounds than expected Swiss rounds).
+    """
+    csv_text = fetch_sheet_csv(sheet_id, tab=tab, session=session)
+    rounds, players, _ = parse_ldc_sheet_csv(csv_text)
+    sheet_players = {
+        p["Player"].strip().lower() for p in players if p.get("Player", "").strip()
+    }
+
+    if not sheet_players:
+        return set(), False, "no players found in sheet"
+
+    total_matches = sum(len(r["Matches"]) for r in rounds)
+    if total_matches == 0:
+        return sheet_players, False, "no matches recorded in sheet"
+
+    expected_swiss = deduce_swiss_rounds(len(sheet_players))
+    if len(rounds) < expected_swiss:
+        return (
+            sheet_players,
+            False,
+            f"only {len(rounds)} round(s) recorded (expected at least {expected_swiss} Swiss rounds)",
+        )
+
+    if total_matches < len(sheet_players):
+        return (
+            sheet_players,
+            False,
+            f"too few matches ({total_matches}) for {len(sheet_players)} players",
+        )
+
+    return sheet_players, True, ""
+
+
+def _is_candidate_sheet_for_date(
+    sheet: dict[str, Any],
+    mtgo_date: datetime.date,
+) -> bool:
+    """Return True if a Drive sheet falls within the date window for an MTGO event.
+
+    Allows ``mtgo_date - drive_date in {-1, 0, +1}`` days to account for
+    Friday-evening US challenges rolling over to Saturday UTC on MTGO (``+1``)
+    and minor 1-day human date typos (``-1``). If a sheet title lacks a
+    parseable date, falls back to matching its monthly folder prefix.
+    """
+    sheet_date = sheet.get("date")
+    if isinstance(sheet_date, datetime.date):
+        return (mtgo_date - sheet_date).days in (-1, 0, 1)
+
+    folder = str(sheet.get("folder") or "")
+    month_name = mtgo_date.strftime("%B").lower()
+    month_prefix = f"{mtgo_date.month} -"
+    return month_name in folder.lower() or month_prefix in folder
+
+
+def match_challenges_to_drive_sheets(
+    events: dict[str, dict[str, Any]],
+    drive_sheets: list[dict[str, Any]],
+    session: requests.Session | None = None,
+) -> int:
+    """Match unmapped MTGO events to LDC Drive sheets verified by player overlap.
+
+    Always verifies candidate sheets against official MTGO results by comparing
+    the player roster on the MTGO decklist page against the players in the sheet.
+    Fails closed: if MTGO cannot be fetched after retries, if a sheet appears
+    partially filled, if players do not match, or if matching is ambiguous, logs
+    a warning and leaves ``sheet_id`` as ``None``.
+
+    Returns:
+        Number of newly matched events.
+    """
+    session = session or requests.Session()
+    session.headers.setdefault("User-Agent", USER_AGENT)
+
+    used_sheet_ids = {
+        str(meta["sheet_id"]) for meta in events.values() if meta.get("sheet_id")
+    }
+    available_sheets = [s for s in drive_sheets if s["sheet_id"] not in used_sheet_ids]
+
+    unmapped_slugs = [slug for slug, meta in events.items() if not meta.get("sheet_id")]
+    if not unmapped_slugs or not available_sheets:
+        return 0
+
+    # Cache fetched sheet rosters so a sheet shared across multiple same-day
+    # candidate checks is only downloaded once.
+    sheet_cache: dict[str, tuple[set[str], bool, str] | None] = {}
+    proposed: dict[str, tuple[str, str, float]] = {}
+
+    for slug in unmapped_slugs:
+        meta = events[slug]
+        mtgo_date = parse_date(meta.get("date"))
+        if mtgo_date is None:
+            continue
+
+        candidates = [
+            s for s in available_sheets if _is_candidate_sheet_for_date(s, mtgo_date)
+        ]
+        if not candidates:
+            continue
+
+        uri = str(meta.get("uri") or "")
+        if not uri:
+            logger.warning("Skipping %s: missing MTGO uri for verification", slug)
+            continue
+
+        mtgo_players = fetch_mtgo_decklist_players(uri, session=session, max_retries=2)
+        if mtgo_players is None:
+            # Warning already logged by fetch_mtgo_decklist_players.
+            continue
+
+        if len(mtgo_players) < MIN_MTGO_PLAYERS_FOR_MATCH:
+            logger.warning(
+                "MTGO page for %s has only %d player(s) (minimum %d required to verify); "
+                "leaving sheet_id as null",
+                slug,
+                len(mtgo_players),
+                MIN_MTGO_PLAYERS_FOR_MATCH,
+            )
+            continue
+
+        tab = str(meta.get("tab") or DEFAULT_LDC_TAB)
+        verified_matches: list[tuple[float, dict[str, Any]]] = []
+        rejected_partial: list[tuple[float, dict[str, Any], str]] = []
+        best_nonmatch_ratio = 0.0
+        best_nonmatch_name = ""
+
+        for sheet in candidates:
+            sid = sheet["sheet_id"]
+            if sid not in sheet_cache:
+                try:
+                    sheet_cache[sid] = extract_ldc_sheet_players_and_completeness(
+                        sid, tab=tab, session=session
+                    )
+                except Exception as exc:
+                    logger.warning(
+                        "Failed to inspect candidate LDC sheet '%s' (%s) for %s: %s",
+                        sheet["name"],
+                        sid,
+                        slug,
+                        exc,
+                    )
+                    sheet_cache[sid] = None
+
+            cached = sheet_cache[sid]
+            if cached is None:
+                continue
+
+            sheet_players, is_complete, reason = cached
+            overlap = len(mtgo_players & sheet_players)
+            ratio = overlap / len(mtgo_players)
+
+            if ratio >= MIN_PLAYER_OVERLAP_RATIO:
+                if not is_complete:
+                    rejected_partial.append((ratio, sheet, reason))
+                else:
+                    verified_matches.append((ratio, sheet))
+            elif ratio > best_nonmatch_ratio:
+                best_nonmatch_ratio = ratio
+                best_nonmatch_name = sheet["name"]
+
+        if len(verified_matches) == 1:
+            ratio, sheet = verified_matches[0]
+            proposed[slug] = (sheet["sheet_id"], sheet["name"], ratio)
+        elif len(verified_matches) > 1:
+            names = ", ".join(
+                f"'{s['name']}' ({s['sheet_id']}, {r:.0%})" for r, s in verified_matches
+            )
+            logger.warning(
+                "Multiple LDC sheets matched players for %s (%s); leaving sheet_id as null",
+                slug,
+                names,
+            )
+        elif rejected_partial:
+            ratio, sheet, reason = max(rejected_partial, key=lambda x: x[0])
+            logger.warning(
+                "Candidate LDC sheet '%s' (%s) matched players for %s (%.0f%% overlap) "
+                "but was rejected as partially filled (%s); leaving sheet_id as null",
+                sheet["name"],
+                sheet["sheet_id"],
+                slug,
+                ratio * 100,
+                reason,
+            )
+        else:
+            logger.warning(
+                "No LDC sheet matched official MTGO players for %s among %d candidate(s) "
+                "(best overlap: %.0f%% with '%s'); leaving sheet_id as null",
+                slug,
+                len(candidates),
+                best_nonmatch_ratio * 100,
+                best_nonmatch_name or "none",
+            )
+
+    # Enforce strict 1-to-1 assignment across events (fail closed on collisions).
+    sheet_to_slugs: dict[str, list[str]] = defaultdict(list)
+    for slug, (sid, _, _) in proposed.items():
+        sheet_to_slugs[sid].append(slug)
+
+    matched_count = 0
+    for slug, (sid, sname, ratio) in proposed.items():
+        if len(sheet_to_slugs[sid]) > 1:
+            logger.warning(
+                "LDC sheet '%s' (%s) matched multiple MTGO events (%s); "
+                "leaving sheet_id as null",
+                sname,
+                sid,
+                ", ".join(sorted(sheet_to_slugs[sid])),
+            )
+            continue
+        events[slug]["sheet_id"] = sid
+        matched_count += 1
+        logger.info(
+            "Matched %s -> '%s' (%s, %.0f%% player overlap)",
+            slug,
+            sname,
+            sid,
+            ratio * 100,
+        )
+
+    return matched_count
 
 
 def parse_ldc_sheet_csv(
@@ -317,7 +731,7 @@ def dump_challenges_yaml(challenges: dict[str, dict[str, Any]], year: int) -> st
     """Format challenges mapping as clean YAML matching repository conventions."""
     lines = [
         f"# Legacy Challenges {year} - LDC Google Sheet Mapping",
-        "# Generated from official MTGO tournament calendar.",
+        "# Generated from official MTGO tournament calendar and LDC Google Drive.",
         "#",
         "# Schema per entry:",
         "#   date: Tournament date (YYYY-MM-DD)",
@@ -328,12 +742,12 @@ def dump_challenges_yaml(challenges: dict[str, dict[str, Any]], year: int) -> st
         "",
     ]
     return dump_challenges_yaml_base(
-        challenges, header_lines=lines, default_tab="Match Up Input"
+        challenges, header_lines=lines, default_tab=DEFAULT_LDC_TAB
     )
 
 
 def update_yaml_for_year(year: int) -> Path:
-    """Create or update legacy_challenges.yaml for year from MTGO calendar."""
+    """Create or update legacy_challenges.yaml for year from MTGO calendar and LDC Drive."""
     yaml_path = (
         REPO_ROOT
         / "datasources"
@@ -346,7 +760,10 @@ def update_yaml_for_year(year: int) -> Path:
         with open(yaml_path, "r", encoding="utf-8") as fp:
             existing = yaml.safe_load(fp) or {}
 
-    calendar_events = fetch_mtgo_calendar_challenges(year)
+    session = requests.Session()
+    session.headers.setdefault("User-Agent", USER_AGENT)
+
+    calendar_events = fetch_mtgo_calendar_challenges(year, session=session)
 
     new_count = 0
     for slug, data in calendar_events.items():
@@ -361,7 +778,27 @@ def update_yaml_for_year(year: int) -> Path:
             if "sheet_id" not in meta:
                 meta["sheet_id"] = None
             if "tab" not in meta:
-                meta["tab"] = "Match Up Input"
+                meta["tab"] = DEFAULT_LDC_TAB
+
+    matched_count = 0
+    unmapped = [m for m in existing.values() if not m.get("sheet_id")]
+    if unmapped:
+        has_jan1_unmapped = any(
+            str(m.get("date") or "") == f"{year}-01-01" for m in unmapped
+        )
+        try:
+            drive_sheets = fetch_ldc_drive_sheets(
+                year,
+                session=session,
+                include_prev_year_december=has_jan1_unmapped,
+            )
+            matched_count = match_challenges_to_drive_sheets(
+                existing, drive_sheets, session=session
+            )
+        except Exception as exc:
+            logger.warning(
+                "Could not fetch or match LDC Drive sheets for %d: %s", year, exc
+            )
 
     sorted_slugs = sorted(
         existing.keys(),
@@ -374,10 +811,11 @@ def update_yaml_for_year(year: int) -> Path:
     yaml_path.write_text(content, encoding="utf-8")
 
     logger.info(
-        "Saved %d challenges to %s (%d newly added)",
+        "Saved %d challenges to %s (%d newly added, %d newly matched)",
         len(sorted_challenges),
         yaml_path,
         new_count,
+        matched_count,
     )
     return yaml_path
 
@@ -481,7 +919,7 @@ def main() -> None:
         "--update-yaml",
         type=int,
         metavar="YEAR",
-        help="Create or update legacy_challenges.yaml for the specified YEAR from the MTGO calendar",
+        help="Create or update legacy_challenges.yaml for the specified YEAR from the MTGO calendar and LDC Google Drive",
     )
     parser.add_argument(
         "--validate",
