@@ -1,0 +1,753 @@
+{
+  "Tournament": {
+    "Id": "legacy-challenge-32-2026-12-0512860525",
+    "Date": "2026-12-05",
+    "Name": "Legacy Challenge 32",
+    "PlayerCount": 40,
+    "Source": "legacy-data-collection",
+    "SheetId": "1gQJVM2yDsWHlxsD4eae1fJ1vtQj4eymMUpKfmZyPsxE"
+  },
+  "Players": [
+    {
+      "Player": "oOMegaGenesis",
+      "Archetype": "Sewer-Cam Combo"
+    },
+    {
+      "Player": "xfile",
+      "Archetype": "Sneak and Show"
+    },
+    {
+      "Player": "moreno13",
+      "Archetype": "Dredge"
+    },
+    {
+      "Player": "TheTaxCollector",
+      "Archetype": "Other Land Based/Fair GSZ"
+    },
+    {
+      "Player": "_INF_",
+      "Archetype": "Hogaak Tempo"
+    },
+    {
+      "Player": "SuperCow12653",
+      "Archetype": "The EPIC Storm"
+    },
+    {
+      "Player": "LucasG1ggs",
+      "Archetype": "Rakdos Reanimator"
+    },
+    {
+      "Player": "KoolooLimpah",
+      "Archetype": "Red Stompy"
+    },
+    {
+      "Player": "choutin",
+      "Archetype": "Sewer-Cam Combo"
+    },
+    {
+      "Player": "bluehen28",
+      "Archetype": "Hogaak Tempo"
+    },
+    {
+      "Player": "OSCA66",
+      "Archetype": "Hogaak Tempo"
+    },
+    {
+      "Player": "RyanWu",
+      "Archetype": "Hogaak Tempo"
+    },
+    {
+      "Player": "dressdown_or_up",
+      "Archetype": "Boros Energy"
+    },
+    {
+      "Player": "SabrinaCarpenter",
+      "Archetype": "Eldrazi"
+    },
+    {
+      "Player": "Dsitt7",
+      "Archetype": "Elves"
+    },
+    {
+      "Player": "Capitano_CL",
+      "Archetype": "Azorius Tempo"
+    },
+    {
+      "Player": "StillbornMuse",
+      "Archetype": "Aluren"
+    },
+    {
+      "Player": "Milkshake_",
+      "Archetype": "Azorius Tempo"
+    },
+    {
+      "Player": "Ozymandias17",
+      "Archetype": "Hogaak Tempo"
+    },
+    {
+      "Player": "habsburger",
+      "Archetype": "Beanstalk Control (Non-Yorion)"
+    },
+    {
+      "Player": "Sockembopem",
+      "Archetype": "Izzet Tempo"
+    },
+    {
+      "Player": "Sarlanga",
+      "Archetype": "Mardu Energy"
+    },
+    {
+      "Player": "WaJoey",
+      "Archetype": "Aluren"
+    },
+    {
+      "Player": "Jumba",
+      "Archetype": "Hogaak Tempo"
+    },
+    {
+      "Player": "monzatubarao",
+      "Archetype": "White Stompy"
+    },
+    {
+      "Player": "Sephir987",
+      "Archetype": "The EPIC Storm"
+    },
+    {
+      "Player": "Matiuzzzo",
+      "Archetype": "Mono Black Reanimator"
+    },
+    {
+      "Player": "Applepies96",
+      "Archetype": "Gruul Stompy"
+    },
+    {
+      "Player": "Hundatare",
+      "Archetype": "The EPIC Storm"
+    },
+    {
+      "Player": "Dioferreira",
+      "Archetype": "Jeskai Control"
+    },
+    {
+      "Player": "komattaman",
+      "Archetype": "Hogaak Tempo"
+    },
+    {
+      "Player": "TheOtherCody",
+      "Archetype": "Boros Energy"
+    },
+    {
+      "Player": "Cachorrowo",
+      "Archetype": "Oops All Spells"
+    },
+    {
+      "Player": "TarmoGal",
+      "Archetype": "Dimir Reanimator"
+    },
+    {
+      "Player": "TheGrimLavamancer",
+      "Archetype": "Sneak and Show"
+    },
+    {
+      "Player": "wonderPreaux",
+      "Archetype": "Doomsday"
+    },
+    {
+      "Player": "albertosd87",
+      "Archetype": "Jeskai Control"
+    },
+    {
+      "Player": "frekinsmart",
+      "Archetype": "Hogaak Tempo"
+    },
+    {
+      "Player": "_Shikamaru_",
+      "Archetype": "Sneak and Show"
+    },
+    {
+      "Player": "Chris_McNasty",
+      "Archetype": "Other Permanent Combo"
+    }
+  ],
+  "Rounds": [
+    {
+      "RoundName": "Round 1",
+      "RoundType": "Swiss",
+      "Matches": [
+        {
+          "Player1": "_INF_",
+          "Player2": "TheGrimLavamancer",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "bluehen28",
+          "Player2": "Capitano_CL",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "choutin",
+          "Player2": "_Shikamaru_",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "dressdown_or_up",
+          "Player2": "wonderPreaux",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Dsitt7",
+          "Player2": "Dioferreira",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Hundatare",
+          "Player2": "TarmoGal",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "komattaman",
+          "Player2": "Cachorrowo",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "KoolooLimpah",
+          "Player2": "Milkshake_",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "moreno13",
+          "Player2": "Applepies96",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "oOMegaGenesis",
+          "Player2": "Matiuzzzo",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "OSCA66",
+          "Player2": "frekinsmart",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Ozymandias17",
+          "Player2": "Chris_McNasty",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "RyanWu",
+          "Player2": "albertosd87",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "SabrinaCarpenter",
+          "Player2": "habsburger",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Sarlanga",
+          "Player2": "WaJoey",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "Sephir987",
+          "Player2": "TheOtherCody",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Sockembopem",
+          "Player2": "Jumba",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "StillbornMuse",
+          "Player2": "monzatubarao",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "TheTaxCollector",
+          "Player2": "SuperCow12653",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "xfile",
+          "Player2": "LucasG1ggs",
+          "Result": "1-2-0"
+        }
+      ]
+    },
+    {
+      "RoundName": "Round 2",
+      "RoundType": "Swiss",
+      "Matches": [
+        {
+          "Player1": "_INF_",
+          "Player2": "RyanWu",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "bluehen28",
+          "Player2": "OSCA66",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "Cachorrowo",
+          "Player2": "Chris_McNasty",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Capitano_CL",
+          "Player2": "Milkshake_",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "choutin",
+          "Player2": "WaJoey",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "habsburger",
+          "Player2": "TheOtherCody",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "KoolooLimpah",
+          "Player2": "dressdown_or_up",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "LucasG1ggs",
+          "Player2": "komattaman",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "moreno13",
+          "Player2": "StillbornMuse",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "oOMegaGenesis",
+          "Player2": "Hundatare",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Ozymandias17",
+          "Player2": "Sephir987",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "SabrinaCarpenter",
+          "Player2": "Dsitt7",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Sarlanga",
+          "Player2": "monzatubarao",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "Sockembopem",
+          "Player2": "Matiuzzzo",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "SuperCow12653",
+          "Player2": "Dioferreira",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "TarmoGal",
+          "Player2": "_Shikamaru_",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "TheTaxCollector",
+          "Player2": "Jumba",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "xfile",
+          "Player2": "Applepies96",
+          "Result": "2-1-0"
+        }
+      ]
+    },
+    {
+      "RoundName": "Round 3",
+      "RoundType": "Swiss",
+      "Matches": [
+        {
+          "Player1": "_INF_",
+          "Player2": "OSCA66",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "bluehen28",
+          "Player2": "monzatubarao",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Capitano_CL",
+          "Player2": "Matiuzzzo",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "choutin",
+          "Player2": "Jumba",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "dressdown_or_up",
+          "Player2": "komattaman",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "habsburger",
+          "Player2": "Applepies96",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "LucasG1ggs",
+          "Player2": "KoolooLimpah",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Milkshake_",
+          "Player2": "Sockembopem",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "moreno13",
+          "Player2": "Ozymandias17",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "oOMegaGenesis",
+          "Player2": "SabrinaCarpenter",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "RyanWu",
+          "Player2": "Dsitt7",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "Sarlanga",
+          "Player2": "Dioferreira",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "Sephir987",
+          "Player2": "TarmoGal",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "StillbornMuse",
+          "Player2": "Cachorrowo",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "SuperCow12653",
+          "Player2": "Hundatare",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "TheTaxCollector",
+          "Player2": "TheOtherCody",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "xfile",
+          "Player2": "WaJoey",
+          "Result": "2-1-0"
+        }
+      ]
+    },
+    {
+      "RoundName": "Round 4",
+      "RoundType": "Swiss",
+      "Matches": [
+        {
+          "Player1": "_INF_",
+          "Player2": "LucasG1ggs",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "bluehen28",
+          "Player2": "Jumba",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Capitano_CL",
+          "Player2": "Ozymandias17",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "dressdown_or_up",
+          "Player2": "WaJoey",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "habsburger",
+          "Player2": "Hundatare",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Milkshake_",
+          "Player2": "Cachorrowo",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "monzatubarao",
+          "Player2": "TarmoGal",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "moreno13",
+          "Player2": "SuperCow12653",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "oOMegaGenesis",
+          "Player2": "choutin",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "OSCA66",
+          "Player2": "Dsitt7",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "RyanWu",
+          "Player2": "Matiuzzzo",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Sarlanga",
+          "Player2": "Applepies96",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Sockembopem",
+          "Player2": "Dioferreira",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "StillbornMuse",
+          "Player2": "Sephir987",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "TheTaxCollector",
+          "Player2": "SabrinaCarpenter",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "xfile",
+          "Player2": "KoolooLimpah",
+          "Result": "2-1-0"
+        }
+      ]
+    },
+    {
+      "RoundName": "Round 5",
+      "RoundType": "Swiss",
+      "Matches": [
+        {
+          "Player1": "_INF_",
+          "Player2": "choutin",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "dressdown_or_up",
+          "Player2": "Milkshake_",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "habsburger",
+          "Player2": "Sephir987",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "KoolooLimpah",
+          "Player2": "Jumba",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "moreno13",
+          "Player2": "Capitano_CL",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "oOMegaGenesis",
+          "Player2": "bluehen28",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "OSCA66",
+          "Player2": "WaJoey",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "RyanWu",
+          "Player2": "monzatubarao",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "SabrinaCarpenter",
+          "Player2": "Ozymandias17",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Sarlanga",
+          "Player2": "Hundatare",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Sockembopem",
+          "Player2": "Applepies96",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "SuperCow12653",
+          "Player2": "StillbornMuse",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "TheTaxCollector",
+          "Player2": "LucasG1ggs",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "xfile",
+          "Player2": "Dsitt7",
+          "Result": "2-0-0"
+        }
+      ]
+    },
+    {
+      "RoundName": "Round 6",
+      "RoundType": "Swiss",
+      "Matches": [
+        {
+          "Player1": "_INF_",
+          "Player2": "SuperCow12653",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "bluehen28",
+          "Player2": "Dsitt7",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "dressdown_or_up",
+          "Player2": "habsburger",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "KoolooLimpah",
+          "Player2": "SabrinaCarpenter",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Milkshake_",
+          "Player2": "Sephir987",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "moreno13",
+          "Player2": "LucasG1ggs",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "oOMegaGenesis",
+          "Player2": "xfile",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "OSCA66",
+          "Player2": "StillbornMuse",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Ozymandias17",
+          "Player2": "Hundatare",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "RyanWu",
+          "Player2": "Capitano_CL",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Sarlanga",
+          "Player2": "Jumba",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Sockembopem",
+          "Player2": "WaJoey",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "TheTaxCollector",
+          "Player2": "choutin",
+          "Result": "2-1-0"
+        }
+      ]
+    },
+    {
+      "RoundName": "Round 7",
+      "RoundType": "Top8",
+      "Matches": [
+        {
+          "Player1": "moreno13",
+          "Player2": "KoolooLimpah",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "oOMegaGenesis",
+          "Player2": "LucasG1ggs",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "TheTaxCollector",
+          "Player2": "_INF_",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "xfile",
+          "Player2": "SuperCow12653",
+          "Result": "2-1-0"
+        }
+      ]
+    },
+    {
+      "RoundName": "Round 8",
+      "RoundType": "Top8",
+      "Matches": [
+        {
+          "Player1": "oOMegaGenesis",
+          "Player2": "TheTaxCollector",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "xfile",
+          "Player2": "moreno13",
+          "Result": "2-1-0"
+        }
+      ]
+    },
+    {
+      "RoundName": "Round 9",
+      "RoundType": "Top8",
+      "Matches": [
+        {
+          "Player1": "oOMegaGenesis",
+          "Player2": "xfile",
+          "Result": "2-0-0"
+        }
+      ]
+    }
+  ]
+}
