@@ -1820,3 +1820,10 @@ legacy-challenge-32-2026-12-1212861747:
   uri: 'https://www.mtgo.com/decklist/legacy-challenge-32-2026-12-1212861747'
   sheet_id: null
   tab: 'Match Up Input'
+
+legacy-challenge-32-2026-12-1312861760:
+  date: '2026-12-13'
+  name: 'Legacy Challenge 32'
+  uri: 'https://www.mtgo.com/decklist/legacy-challenge-32-2026-12-1312861760'
+  sheet_id: null
+  tab: 'Match Up Input'

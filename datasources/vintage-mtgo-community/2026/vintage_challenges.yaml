@@ -1328,12 +1328,19 @@ vintage-challenge-32-2026-12-1212861750:
   date: '2026-12-12'
   name: 'Vintage Challenge 32'
   uri: 'https://www.mtgo.com/decklist/vintage-challenge-32-2026-12-1212861750'
-  sheet_id: null
+  sheet_id: '1qRamiOTsG6rQlTLjDa-QjAwZNZzQYxRKuC_KlCEzOJo'
   tab: 'Standings'
 
 vintage-challenge-16-2026-12-1312861756:
   date: '2026-12-13'
   name: 'Vintage Challenge 16'
   uri: 'https://www.mtgo.com/decklist/vintage-challenge-16-2026-12-1312861756'
-  sheet_id: null
+  sheet_id: '11nNd2R2anziSh0Q_7yjETOO8FyxWE-NvxNzXFiA0uwc'
+  tab: 'Standings'
+
+vintage-challenge-32-2026-12-1312861763:
+  date: '2026-12-13'
+  name: 'Vintage Challenge 32'
+  uri: 'https://www.mtgo.com/decklist/vintage-challenge-32-2026-12-1312861763'
+  sheet_id: '1g1y7RjKCgV1A6oIileXbIGPBmWb4sndvxTs0qkmNKS0'
   tab: 'Standings'
