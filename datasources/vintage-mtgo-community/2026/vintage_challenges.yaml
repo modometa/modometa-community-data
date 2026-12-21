@@ -610,6 +610,13 @@ vintage-challenge-32-2026-05-2412842927:
   sheet_id: '1sj81rZaV4eXqzMYINXD87rwU9UvbitaqbWs9JD1qtoo'
   tab: 'Standings'
 
+vintage-challenge-32-2026-12-1112842927:
+  date: '2026-05-24'
+  name: 'Vintage Challenge 32'
+  uri: 'https://www.mtgo.com/decklist/vintage-challenge-32-2026-12-1112842927'
+  sheet_id: '1sj81rZaV4eXqzMYINXD87rwU9UvbitaqbWs9JD1qtoo'
+  tab: 'Standings'
+
 vintage-challenge-32-2026-05-2812843378:
   date: '2026-05-28'
   name: 'Vintage Challenge 32'
@@ -628,6 +635,13 @@ vintage-challenge-32-2026-05-3012843411:
   date: '2026-05-30'
   name: 'Vintage Challenge 32'
   uri: 'https://www.mtgo.com/decklist/vintage-challenge-32-2026-05-3012843411'
+  sheet_id: '1ahYEWq9ProxxioTQ14JSgOJa3uHJ4IGVBYwnzmF0zRU'
+  tab: 'Standings'
+
+vintage-challenge-32-2026-12-1612843411:
+  date: '2026-05-30'
+  name: 'Vintage Challenge 32'
+  uri: 'https://www.mtgo.com/decklist/vintage-challenge-32-2026-12-1612843411'
   sheet_id: '1ahYEWq9ProxxioTQ14JSgOJa3uHJ4IGVBYwnzmF0zRU'
   tab: 'Standings'
 
@@ -1356,5 +1370,12 @@ vintage-challenge-32-2026-12-1912862649:
   date: '2026-12-19'
   name: 'Vintage Challenge 32'
   uri: 'https://www.mtgo.com/decklist/vintage-challenge-32-2026-12-1912862649'
+  sheet_id: null
+  tab: 'Standings'
+
+vintage-challenge-32-2026-12-2012862662:
+  date: '2026-12-20'
+  name: 'Vintage Challenge 32'
+  uri: 'https://www.mtgo.com/decklist/vintage-challenge-32-2026-12-2012862662'
   sheet_id: null
   tab: 'Standings'
