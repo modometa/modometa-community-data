@@ -1874,7 +1874,7 @@ legacy-challenge-32-2026-12-1512861777:
   date: '2026-12-15'
   name: 'Legacy Challenge 32'
   uri: 'https://www.mtgo.com/decklist/legacy-challenge-32-2026-12-1512861777'
-  sheet_id: null
+  sheet_id: '19pHKZmsDFJ_5xXc6YG2EGGxj7enyTfAb8ysNa3pOHME'
   tab: 'Match Up Input'
 
 legacy-challenge-16-2026-12-1612862797:
@@ -1888,26 +1888,33 @@ legacy-challenge-32-2026-12-1912862642:
   date: '2026-12-19'
   name: 'Legacy Challenge 32'
   uri: 'https://www.mtgo.com/decklist/legacy-challenge-32-2026-12-1912862642'
-  sheet_id: null
+  sheet_id: '1twEbbQjbbUzUsyQeA6FdP_TQrfcR9Jw_ugly7m90AY0'
   tab: 'Match Up Input'
 
 legacy-challenge-32-2026-12-1912862646:
   date: '2026-12-19'
   name: 'Legacy Challenge 32'
   uri: 'https://www.mtgo.com/decklist/legacy-challenge-32-2026-12-1912862646'
-  sheet_id: null
+  sheet_id: '1oT_8_wseLcyC2GydSOCBPKNxetCz-SrGuoLx12ZxsYQ'
   tab: 'Match Up Input'
 
 legacy-challenge-16-2026-12-2012862654:
   date: '2026-12-20'
   name: 'Legacy Challenge 16'
   uri: 'https://www.mtgo.com/decklist/legacy-challenge-16-2026-12-2012862654'
-  sheet_id: null
+  sheet_id: '1UOTa_20qis15fkRQnKvhTaoc7OuRpIQBjp4zAi1Nxus'
   tab: 'Match Up Input'
 
 legacy-challenge-32-2026-12-2012862659:
   date: '2026-12-20'
   name: 'Legacy Challenge 32'
   uri: 'https://www.mtgo.com/decklist/legacy-challenge-32-2026-12-2012862659'
+  sheet_id: '1WHRwHZem2OqH_q485QA7tP4nvEarzi3E22xhk1ynsQQ'
+  tab: 'Match Up Input'
+
+legacy-challenge-32-2026-12-2212862676:
+  date: '2026-12-22'
+  name: 'Legacy Challenge 32'
+  uri: 'https://www.mtgo.com/decklist/legacy-challenge-32-2026-12-2212862676'
   sheet_id: null
   tab: 'Match Up Input'

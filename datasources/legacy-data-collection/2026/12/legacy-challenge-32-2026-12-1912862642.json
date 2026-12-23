@@ -1,0 +1,835 @@
+{
+  "Tournament": {
+    "Id": "legacy-challenge-32-2026-12-1912862642",
+    "Date": "2026-12-19",
+    "Name": "Legacy Challenge 32",
+    "PlayerCount": 43,
+    "Source": "legacy-data-collection",
+    "SheetId": "1twEbbQjbbUzUsyQeA6FdP_TQrfcR9Jw_ugly7m90AY0"
+  },
+  "Players": [
+    {
+      "Player": "AndrewWa",
+      "Archetype": "Other Permanent Combo"
+    },
+    {
+      "Player": "MayhemDJ",
+      "Archetype": "Mystic Forge Combo"
+    },
+    {
+      "Player": "duke12",
+      "Archetype": "Dimir Reanimator"
+    },
+    {
+      "Player": "DominiqueTutor",
+      "Archetype": "Hogaak Moonshadow"
+    },
+    {
+      "Player": "Ozymandias17",
+      "Archetype": "Beanstalk Control (Non-Yorion)"
+    },
+    {
+      "Player": "Aced5",
+      "Archetype": "Elves"
+    },
+    {
+      "Player": "wizardpasta",
+      "Archetype": "Hogaak Tempo"
+    },
+    {
+      "Player": "Selfeisek",
+      "Archetype": "Mardu Energy"
+    },
+    {
+      "Player": "GoblinK1ng",
+      "Archetype": "Rakdos Reanimator"
+    },
+    {
+      "Player": "Otazz",
+      "Archetype": "Sewer-Cam Combo"
+    },
+    {
+      "Player": "JohnK_107",
+      "Archetype": "Tron"
+    },
+    {
+      "Player": "noodle_boi",
+      "Archetype": "Red Painter"
+    },
+    {
+      "Player": "Capitano_CL",
+      "Archetype": "Azorius Tempo"
+    },
+    {
+      "Player": "Jay_Dreif",
+      "Archetype": "Elves"
+    },
+    {
+      "Player": "MatsOle",
+      "Archetype": "Elves"
+    },
+    {
+      "Player": "Cuda792",
+      "Archetype": "Tron"
+    },
+    {
+      "Player": "venefica",
+      "Archetype": "Doomsday"
+    },
+    {
+      "Player": "musasabi",
+      "Archetype": "Mardu Energy"
+    },
+    {
+      "Player": "HolaChico",
+      "Archetype": "Burn/Red Prowess"
+    },
+    {
+      "Player": "Leylines",
+      "Archetype": "Cradle Control"
+    },
+    {
+      "Player": "ecobaronen",
+      "Archetype": "Azorius Tempo"
+    },
+    {
+      "Player": "Unlif3",
+      "Archetype": "Hogaak Tempo"
+    },
+    {
+      "Player": "Darkowicz",
+      "Archetype": "Black Stompy"
+    },
+    {
+      "Player": "unemployment",
+      "Archetype": "Boros Energy"
+    },
+    {
+      "Player": "terrypolitis",
+      "Archetype": "Izzet Tempo"
+    },
+    {
+      "Player": "kentaro_hokori",
+      "Archetype": "Hogaak Tempo"
+    },
+    {
+      "Player": "Matiuzzzo",
+      "Archetype": "Hogaak Tempo"
+    },
+    {
+      "Player": "Sarlanga",
+      "Archetype": "Dredge"
+    },
+    {
+      "Player": "LucasG1ggs",
+      "Archetype": "Dimir Reanimator"
+    },
+    {
+      "Player": "berto741",
+      "Archetype": "Aluren"
+    },
+    {
+      "Player": "Applepies96",
+      "Archetype": "Esper Control"
+    },
+    {
+      "Player": "Pastries",
+      "Archetype": "Boros Energy"
+    },
+    {
+      "Player": "Cachorrowo",
+      "Archetype": "Mystic Forge Combo"
+    },
+    {
+      "Player": "The_Kingpin",
+      "Archetype": "Eldrazi"
+    },
+    {
+      "Player": "XanaZero",
+      "Archetype": "Jeskai Control"
+    },
+    {
+      "Player": "ScreenwriterNY",
+      "Archetype": "Cephalid Breakfast"
+    },
+    {
+      "Player": "RavenTheLight",
+      "Archetype": "Death and Taxes - BW (Yorion)"
+    },
+    {
+      "Player": "totemsilence",
+      "Archetype": "Hogaak Tempo"
+    },
+    {
+      "Player": "C_S_W____",
+      "Archetype": "Hogaak Tempo"
+    },
+    {
+      "Player": "LegacyGrinder",
+      "Archetype": "Other Permanent Combo"
+    },
+    {
+      "Player": "uoshua",
+      "Archetype": "Coveted Jewel Combo"
+    },
+    {
+      "Player": "stancil9",
+      "Archetype": "Maverick"
+    },
+    {
+      "Player": "_Chamytinho_",
+      "Archetype": "Sneak and Show"
+    }
+  ],
+  "Rounds": [
+    {
+      "RoundName": "Round 1",
+      "RoundType": "Swiss",
+      "Matches": [
+        {
+          "Player1": "Aced5",
+          "Player2": "RavenTheLight",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "AndrewWa",
+          "Player2": "totemsilence",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Capitano_CL",
+          "Player2": "Cachorrowo",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "Cuda792",
+          "Player2": "Pastries",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "DominiqueTutor",
+          "Player2": "Applepies96",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "duke12",
+          "Player2": "noodle_boi",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "ecobaronen",
+          "Player2": "uoshua",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "GoblinK1ng",
+          "Player2": "Darkowicz",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "JohnK_107",
+          "Player2": "Jay_Dreif",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Leylines",
+          "Player2": "LucasG1ggs",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Matiuzzzo",
+          "Player2": "berto741",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "MatsOle",
+          "Player2": "_Chamytinho_",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "MayhemDJ",
+          "Player2": "HolaChico",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "musasabi",
+          "Player2": "stancil9",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Ozymandias17",
+          "Player2": "LegacyGrinder",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Selfeisek",
+          "Player2": "C_S_W____",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "terrypolitis",
+          "Player2": "Sarlanga",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "unemployment",
+          "Player2": "The_Kingpin",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "venefica",
+          "Player2": "Unlif3",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "wizardpasta",
+          "Player2": "Otazz",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "XanaZero",
+          "Player2": "ScreenwriterNY",
+          "Result": "2-0-0"
+        }
+      ]
+    },
+    {
+      "RoundName": "Round 2",
+      "RoundType": "Swiss",
+      "Matches": [
+        {
+          "Player1": "AndrewWa",
+          "Player2": "venefica",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Applepies96",
+          "Player2": "The_Kingpin",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "Capitano_CL",
+          "Player2": "C_S_W____",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Darkowicz",
+          "Player2": "stancil9",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "DominiqueTutor",
+          "Player2": "Leylines",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "duke12",
+          "Player2": "Matiuzzzo",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "GoblinK1ng",
+          "Player2": "kentaro_hokori",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "HolaChico",
+          "Player2": "terrypolitis",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Jay_Dreif",
+          "Player2": "uoshua",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "JohnK_107",
+          "Player2": "unemployment",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "LucasG1ggs",
+          "Player2": "Pastries",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "MatsOle",
+          "Player2": "XanaZero",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "MayhemDJ",
+          "Player2": "Cachorrowo",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "musasabi",
+          "Player2": "ecobaronen",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "noodle_boi",
+          "Player2": "totemsilence",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Otazz",
+          "Player2": "berto741",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Ozymandias17",
+          "Player2": "Aced5",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "RavenTheLight",
+          "Player2": "_Chamytinho_",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Selfeisek",
+          "Player2": "Cuda792",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Unlif3",
+          "Player2": "LegacyGrinder",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "wizardpasta",
+          "Player2": "Sarlanga",
+          "Result": "2-0-0"
+        }
+      ]
+    },
+    {
+      "RoundName": "Round 3",
+      "RoundType": "Swiss",
+      "Matches": [
+        {
+          "Player1": "Aced5",
+          "Player2": "The_Kingpin",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "AndrewWa",
+          "Player2": "duke12",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "berto741",
+          "Player2": "stancil9",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Capitano_CL",
+          "Player2": "unemployment",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Cuda792",
+          "Player2": "Unlif3",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "DominiqueTutor",
+          "Player2": "ecobaronen",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "GoblinK1ng",
+          "Player2": "ScreenwriterNY",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "HolaChico",
+          "Player2": "Sarlanga",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "Jay_Dreif",
+          "Player2": "venefica",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "JohnK_107",
+          "Player2": "MatsOle",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "Leylines",
+          "Player2": "Darkowicz",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "LucasG1ggs",
+          "Player2": "RavenTheLight",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "MayhemDJ",
+          "Player2": "XanaZero",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "noodle_boi",
+          "Player2": "musasabi",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "Otazz",
+          "Player2": "Matiuzzzo",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Ozymandias17",
+          "Player2": "wizardpasta",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Pastries",
+          "Player2": "uoshua",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Selfeisek",
+          "Player2": "kentaro_hokori",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "terrypolitis",
+          "Player2": "Applepies96",
+          "Result": "2-1-0"
+        }
+      ]
+    },
+    {
+      "RoundName": "Round 4",
+      "RoundType": "Swiss",
+      "Matches": [
+        {
+          "Player1": "Aced5",
+          "Player2": "wizardpasta",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "AndrewWa",
+          "Player2": "Sarlanga",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Applepies96",
+          "Player2": "uoshua",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "berto741",
+          "Player2": "XanaZero",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Capitano_CL",
+          "Player2": "Leylines",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "duke12",
+          "Player2": "MatsOle",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "GoblinK1ng",
+          "Player2": "musasabi",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "HolaChico",
+          "Player2": "ecobaronen",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Jay_Dreif",
+          "Player2": "Cuda792",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "JohnK_107",
+          "Player2": "LucasG1ggs",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Matiuzzzo",
+          "Player2": "RavenTheLight",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "MayhemDJ",
+          "Player2": "DominiqueTutor",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "noodle_boi",
+          "Player2": "Darkowicz",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Otazz",
+          "Player2": "kentaro_hokori",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Ozymandias17",
+          "Player2": "Selfeisek",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Pastries",
+          "Player2": "The_Kingpin",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Unlif3",
+          "Player2": "terrypolitis",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "venefica",
+          "Player2": "unemployment",
+          "Result": "2-0-0"
+        }
+      ]
+    },
+    {
+      "RoundName": "Round 5",
+      "RoundType": "Swiss",
+      "Matches": [
+        {
+          "Player1": "Aced5",
+          "Player2": "MatsOle",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "AndrewWa",
+          "Player2": "DominiqueTutor",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Darkowicz",
+          "Player2": "Applepies96",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "duke12",
+          "Player2": "Cuda792",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "ecobaronen",
+          "Player2": "LucasG1ggs",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "GoblinK1ng",
+          "Player2": "Capitano_CL",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "HolaChico",
+          "Player2": "Pastries",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Jay_Dreif",
+          "Player2": "Sarlanga",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Leylines",
+          "Player2": "kentaro_hokori",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "MayhemDJ",
+          "Player2": "Ozymandias17",
+          "Result": "1-2-0"
+        },
+        {
+          "Player1": "noodle_boi",
+          "Player2": "Matiuzzzo",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Otazz",
+          "Player2": "JohnK_107",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Selfeisek",
+          "Player2": "Unlif3",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "terrypolitis",
+          "Player2": "The_Kingpin",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "unemployment",
+          "Player2": "RavenTheLight",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "venefica",
+          "Player2": "berto741",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "wizardpasta",
+          "Player2": "musasabi",
+          "Result": "2-0-0"
+        }
+      ]
+    },
+    {
+      "RoundName": "Round 6",
+      "RoundType": "Swiss",
+      "Matches": [
+        {
+          "Player1": "Aced5",
+          "Player2": "Otazz",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "AndrewWa",
+          "Player2": "Selfeisek",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Capitano_CL",
+          "Player2": "berto741",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Darkowicz",
+          "Player2": "The_Kingpin",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "DominiqueTutor",
+          "Player2": "Cuda792",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "duke12",
+          "Player2": "Ozymandias17",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "Jay_Dreif",
+          "Player2": "MatsOle",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "JohnK_107",
+          "Player2": "HolaChico",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "MayhemDJ",
+          "Player2": "GoblinK1ng",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "musasabi",
+          "Player2": "Leylines",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "noodle_boi",
+          "Player2": "ecobaronen",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Sarlanga",
+          "Player2": "Applepies96",
+          "Result": "0-2-0"
+        },
+        {
+          "Player1": "terrypolitis",
+          "Player2": "Matiuzzzo",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "unemployment",
+          "Player2": "LucasG1ggs",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "Unlif3",
+          "Player2": "Pastries",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "wizardpasta",
+          "Player2": "venefica",
+          "Result": "2-0-0"
+        }
+      ]
+    },
+    {
+      "RoundName": "Round 7",
+      "RoundType": "Top8",
+      "Matches": [
+        {
+          "Player1": "AndrewWa",
+          "Player2": "Aced5",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "DominiqueTutor",
+          "Player2": "Ozymandias17",
+          "Result": "2-1-0"
+        },
+        {
+          "Player1": "duke12",
+          "Player2": "Selfeisek",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "MayhemDJ",
+          "Player2": "wizardpasta",
+          "Result": "2-0-0"
+        }
+      ]
+    },
+    {
+      "RoundName": "Round 8",
+      "RoundType": "Top8",
+      "Matches": [
+        {
+          "Player1": "AndrewWa",
+          "Player2": "duke12",
+          "Result": "2-0-0"
+        },
+        {
+          "Player1": "MayhemDJ",
+          "Player2": "DominiqueTutor",
+          "Result": "2-1-0"
+        }
+      ]
+    },
+    {
+      "RoundName": "Round 9",
+      "RoundType": "Top8",
+      "Matches": [
+        {
+          "Player1": "AndrewWa",
+          "Player2": "MayhemDJ",
+          "Result": "2-1-0"
+        }
+      ]
+    }
+  ]
+}
