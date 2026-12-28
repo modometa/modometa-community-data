@@ -344,11 +344,25 @@ vintage-challenge-32-2026-03-2012835987:
   sheet_id: '1KIClVWf_3QOxtWD4Mln1l6MNBdMIL6-kigbeUGXO2gQ'
   tab: 'Standings'
 
+vintage-challenge-32-2026-02-0612835999:
+  date: '2026-03-21'
+  name: 'Vintage Challenge 32'
+  uri: 'https://www.mtgo.com/decklist/vintage-challenge-32-2026-02-0612835999'
+  sheet_id: '1AIDuOHQVuzCE09vKQYR_C7TCTf6f9Q2qpDW5clUquLQ'
+  tab: 'Standings'
+
 vintage-challenge-32-2026-03-2112835999:
   date: '2026-03-21'
   name: 'Vintage Challenge 32'
   uri: 'https://www.mtgo.com/decklist/vintage-challenge-32-2026-03-2112835999'
   sheet_id: '1AIDuOHQVuzCE09vKQYR_C7TCTf6f9Q2qpDW5clUquLQ'
+  tab: 'Standings'
+
+vintage-challenge-32-2025-12-0212836006:
+  date: '2026-03-22'
+  name: 'Vintage Challenge 32'
+  uri: 'https://www.mtgo.com/decklist/vintage-challenge-32-2025-12-0212836006'
+  sheet_id: '1UgVY3XVSMxq2FkAOikBCfaVgUhTh4Q18y0oGWKOC1uI'
   tab: 'Standings'
 
 vintage-challenge-32-2026-03-2212836006:
@@ -365,11 +379,25 @@ vintage-challenge-32-2026-03-2612836737:
   sheet_id: '1yQjshPIQODCOZx6dDFn_X7MqKNuy8XDfp4tnCpU9k50'
   tab: 'Standings'
 
+vintage-challenge-32-2026-04-2412836737:
+  date: '2026-03-26'
+  name: 'Vintage Challenge 32'
+  uri: 'https://www.mtgo.com/decklist/vintage-challenge-32-2026-04-2412836737'
+  sheet_id: '1yQjshPIQODCOZx6dDFn_X7MqKNuy8XDfp4tnCpU9k50'
+  tab: 'Standings'
+
 vintage-challenge-32-2026-03-2712836758:
   date: '2026-03-27'
   name: 'Vintage Challenge 32'
   uri: 'https://www.mtgo.com/decklist/vintage-challenge-32-2026-03-2712836758'
   sheet_id: '1HeizcBnC0xTqklU6Hi91hP3q4QjZ5KhTfbX248HT09I'
+  tab: 'Standings'
+
+vintage-challenge-32-2026-02-1412836770:
+  date: '2026-03-28'
+  name: 'Vintage Challenge 32'
+  uri: 'https://www.mtgo.com/decklist/vintage-challenge-32-2026-02-1412836770'
+  sheet_id: '1WNHGDeA6XWun8Fmx5yKGUdx3XGGfKefje1tc6aP7Zs0'
   tab: 'Standings'
 
 vintage-challenge-32-2026-03-2812836770:
@@ -1385,4 +1413,18 @@ vintage-challenge-32-2026-12-2012862662:
   name: 'Vintage Challenge 32'
   uri: 'https://www.mtgo.com/decklist/vintage-challenge-32-2026-12-2012862662'
   sheet_id: '1M4guI0uDcIgQIXnbxBo8mzTOFfRLsmKezk355QSIgiM'
+  tab: 'Standings'
+
+vintage-challenge-32-2026-12-2612863274:
+  date: '2026-12-26'
+  name: 'Vintage Challenge 32'
+  uri: 'https://www.mtgo.com/decklist/vintage-challenge-32-2026-12-2612863274'
+  sheet_id: null
+  tab: 'Standings'
+
+vintage-challenge-32-2026-12-2712863287:
+  date: '2026-12-27'
+  name: 'Vintage Challenge 32'
+  uri: 'https://www.mtgo.com/decklist/vintage-challenge-32-2026-12-2712863287'
+  sheet_id: null
   tab: 'Standings'
